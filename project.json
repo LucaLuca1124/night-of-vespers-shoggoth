@@ -38,7 +38,7 @@
             "id": "c2dd3c5a-2dfd-42fa-ba8f-ffbf1eb87a9f",
             "project_number": 108,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "To ensure your continued well-being, you'll need to dilligently seal up the entrances to Maddalena's Sanctuary that the Sorrows have so rudely carved open.",
                 "illustration": "./images/Screenshot_4.jpg",
                 "illustration_pan_x": 577.0,
@@ -115,7 +115,7 @@
             "id": "16420ed8-b2ef-4cf4-bc25-1c675a62493f",
             "project_number": 107,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "Alone in this dark and unfathomable place, you endure the endless storm, desperately attempting to keep sight of the white owl overhead.",
                 "illustration": "./images/maena-paillet-laurentweb.jpg",
                 "illustration_pan_x": 775,
@@ -318,8 +318,8 @@
                 "health": "1",
                 "horror": 1,
                 "illustration": "./images/FourE8iaEAAnRqZ.jpg",
-                "illustration_pan_x": -248,
-                "illustration_pan_y": 444,
+                "illustration_pan_x": -918.0,
+                "illustration_pan_y": 45.0,
                 "illustration_rotation": 48.7,
                 "illustration_scale": 1,
                 "illustrator": "Illus. Benjamin Conallin",
@@ -394,21 +394,6 @@
             "encounter_set": "cb095f17-f52b-411d-9e12-71effe8a1c74"
         },
         {
-            "name": "A Light in the Storm",
-            "id": "2bc41e77-55f3-435b-94a9-7649163317d3",
-            "project_number": 109,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\nMaddalena's words echo in your mind as you race to keep up with the white owl. \"This is the Astral Plane,\" she says. \"The realm of quintessence, and of the soul. Here, I hold power strong enough to keep you safe. But we are not alone -- three great evils from the dawn of time pursue us. The Three Mothers -- Tenebrarum, Suspiriorum, and Lachrymarum. The Sorrows. The primordial storm through which we now walk is their birthplace.\"\nYou shield your eyes from the pounding rain as you shout up to the owl above. Wouldn't that mean that these Sorrows -- whoever they are -- wield power here, as well?\n\"Yes,\" the voice replies. \"So we keep moving.\" \n:::\nPut Antediluvian Waters into play. Discard cards from the top of the encounter deck until a treachery from the Unhallowed Land set is revealed and attach it to Antediluvian Waters. This encounter set can be identified by the following icon: <image src=\"./images/column.png\">\n::: left\nFlip this card back over.",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "5",
-            "encounter_set": "cb095f17-f52b-411d-9e12-71effe8a1c74"
-        },
-        {
             "name": "Tridevi Marg",
             "id": "f35699e9-c03c-4ef8-b0af-4f9f7ae1dc1f",
             "project_number": 120,
@@ -450,6 +435,7 @@
             "project_number": 109,
             "front": {
                 "clues": "1<per>",
+                "collection_number": "<exn>a",
                 "connection": "square",
                 "connections": [
                     "circle",
@@ -469,6 +455,8 @@
                 "type": "location"
             },
             "back": {
+                "name": "A Light in the Storm",
+                "collection_number": "<exn>b",
                 "connections": "<copy>",
                 "illustration": "./images/piotr-jablonski-impression-of-the-void-n-4-sa.jpg",
                 "illustration_pan_x": -1165,
@@ -476,24 +464,10 @@
                 "illustration_rotation": -0.71,
                 "illustration_scale": 2.36,
                 "illustrator": "Illus. Piotr Jablonski",
-                "type": "encounter"
+                "text": "::: blockquote\nMaddalena's words echo in your mind as you race to keep up with the white owl. \"This is the Astral Plane,\" she says. \"The realm of quintessence, and of the soul. Here, I hold power strong enough to keep you safe. But we are not alone -- three great evils from the dawn of time pursue us. The Three Mothers -- Tenebrarum, Suspiriorum, and Lachrymarum. The Sorrows. The primordial storm through which we now walk is their birthplace.\"\nYou shield your eyes from the pounding rain as you shout up to the owl above. Wouldn't that mean that these Sorrows -- whoever they are -- wield power here, as well?\n\"Yes,\" the voice replies. \"So we keep moving.\" \n:::\nPut Antediluvian Waters into play. Discard cards from the top of the encounter deck until a treachery from the Unhallowed Land set is revealed and attach it to Antediluvian Waters. This encounter set can be identified by the following icon: \n:::center\n<size 80><image src=\"./images/column.png\"></size>\n:::\n::: left\nFlip this card back over.",
+                "type": "story"
             },
             "encounter_number": "5",
-            "encounter_set": "cb095f17-f52b-411d-9e12-71effe8a1c74"
-        },
-        {
-            "name": "A Mountain of Regret",
-            "id": "6d9edc2b-1b10-48f9-b903-67a94324a2b6",
-            "project_number": 110,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\nYou dodge the violent, clawing shadows snapping at your heels and push upward toward the great spiraling void. “Servants of the Sorrows,” Maddalena explains as her owl soars through the giant hole. “This realm is a prison for the souls of their prey.”\nOut of breath, you wonder aloud -- why you? Why are the Sorrows after you? What does <b>any</b> of this have to do with you?\nFor the first time, Maddalena’s voice falters. “I… thought I would need help. Of all the people in Arkham, I learned of you and your exploits. I believed no one else would have been capable to contend against them, and was... too eager. Yet, now, in my haste… I appear to have damned us both.”\nHer voice falls silent for a moment before regaining its usual commanding tone. “Come. You’re almost there. Enter the void.”\n:::\nPut The Long Quiet into play and move each investigator there.\n::: left\nFlip this card back over.\n::: hr",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "7",
             "encounter_set": "cb095f17-f52b-411d-9e12-71effe8a1c74"
         },
         {
@@ -502,6 +476,7 @@
             "project_number": 111,
             "front": {
                 "clues": "1<per>",
+                "collection_number": "<exn>a",
                 "connection": "cross",
                 "connections": [
                     "triangle",
@@ -520,6 +495,8 @@
                 "type": "location"
             },
             "back": {
+                "name": "A Mountain of Regret",
+                "collection_number": "<exn>b",
                 "connection": "<copy>",
                 "connections": "<copy>",
                 "illustration": "./images/piotr-jablonski-impression-of-the-void-n-4-sa.jpg",
@@ -527,8 +504,8 @@
                 "illustration_pan_y": 250,
                 "illustration_scale": 1.16,
                 "illustrator": "Illus. Piotr Jablonski",
-                "traits": "Dreamscape.",
-                "type": "encounter"
+                "text": "::: blockquote\nYou dodge the violent, clawing shadows snapping at your heels and push upward toward the great spiraling void. “Servants of the Sorrows,” Maddalena explains as her owl soars through the giant hole. “This realm is a prison for the souls of their prey.”\nOut of breath, you wonder aloud -- why you? Why are the Sorrows after you? What does <b>any</b> of this have to do with you?\nFor the first time, Maddalena’s voice falters. “I… thought I would need help. Of all the people in Arkham, I learned of you and your exploits. I believed no one else would have been capable to contend against them, and was... too eager. Yet, now, in my haste… I appear to have damned us both.”\nHer voice falls silent for a moment before regaining its usual commanding tone. “Come. You’re almost there. Enter the void.”\n:::\nPut The Long Quiet into play and move each investigator there.\n::: left\nFlip this card back over.",
+                "type": "story"
             },
             "encounter_number": "7",
             "encounter_set": "cb095f17-f52b-411d-9e12-71effe8a1c74"
@@ -645,26 +622,12 @@
             "encounter_set": "cb095f17-f52b-411d-9e12-71effe8a1c74"
         },
         {
-            "name": "A Sea of Troubles",
-            "id": "e0777dd0-0c65-4177-b903-5acf32c3196e",
-            "project_number": 111,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\nA thousand questions blaze in your mind as you slog through the sandbanks of the ancient sea. Why are these \"Sorrows\" after you? Who is this woman, guiding you through this bizarre place?\n\"I am a servant of Aradia di Tuscano, breaker of shackles and daughter of the goddess Diana,\" says Maddalena's voice. \"The Sorrows have been enemies of my lady for eons. As I said, they hold immense power here in the Astral Plane. But on Earth, their strength is tethered to their lairs -- places of great significance to them. For reasons I do not know, for the first time in a millennium, each of the Three Mothers had left her lair and converged upon your Arkham. I moved against them, and... misjudged their strength.\"\n:::\nPut The Yawning Void into play. Search the encounter deck and discard pile for 1 <investigator> copies of Grasping Shadow. Spawn those enemies at each location in play (empty locations first, if possible.)\n::: left\nFlip this card back over.\n::: hr",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "6",
-            "encounter_set": "cb095f17-f52b-411d-9e12-71effe8a1c74"
-        },
-        {
             "name": "Antediluvean Waters",
             "id": "3b8e9efb-7ce3-4f2c-9db1-e406faec90f4",
             "project_number": 110,
             "front": {
                 "clues": "2<per>",
+                "collection_number": "<exn>a",
                 "connection": "triangle",
                 "connections": [
                     "square",
@@ -683,6 +646,8 @@
                 "type": "location"
             },
             "back": {
+                "name": "A Sea of Troubles",
+                "collection_number": "<exn>b",
                 "connection": "<copy>",
                 "connections": "<copy>",
                 "illustration": "./images/A Sea of Troubles#1-Front.png",
@@ -690,8 +655,8 @@
                 "illustration_pan_y": 128.0,
                 "illustration_scale": 1.32,
                 "illustrator": "Illus. Piotr Jablonski",
-                "traits": "Primeval.",
-                "type": "encounter"
+                "text": "::: blockquote\nA thousand questions blaze in your mind as you slog through the sandbanks of the ancient sea. Why are these \"Sorrows\" after you? Who is this woman, guiding you through this bizarre place?\n\"I am a servant of Aradia di Tuscano, breaker of shackles and daughter of the goddess Diana,\" says Maddalena's voice. \"The Sorrows have been enemies of my lady for eons. As I said, they hold immense power here in the Astral Plane. But on Earth, their strength is tethered to their lairs -- places of great significance to them. For reasons I do not know, for the first time in a millennium, each of the Three Mothers had left her lair and converged upon your Arkham. I moved against them, and... misjudged their strength.\"\n:::\nPut The Yawning Void into play. Search the encounter deck and discard pile for 1 <investigator> copies of Grasping Shadow. Spawn those enemies at each location in play (empty locations first, if possible.)\n::: left\nFlip this card back over.",
+                "type": "story"
             },
             "encounter_number": "6",
             "encounter_set": "cb095f17-f52b-411d-9e12-71effe8a1c74"
@@ -915,7 +880,7 @@
                 "type": "story"
             },
             "back": {
-                "type": "story"
+                "type": "encounter"
             },
             "encounter_number": "17",
             "encounter_set": "cb095f17-f52b-411d-9e12-71effe8a1c74"
@@ -1274,10 +1239,10 @@
                 "health": "1",
                 "horror": 0,
                 "illustration": "./images/betty jiang.jpg",
-                "illustration_pan_x": -149.0,
-                "illustration_pan_y": 971.0,
+                "illustration_pan_x": -251.0,
+                "illustration_pan_y": 881.0,
                 "illustration_rotation": -5.57,
-                "illustration_scale": 3.147,
+                "illustration_scale": 3.1,
                 "illustrator": "Illus. Betty Jiang",
                 "level": "None",
                 "text": "Hunter. Jinxed.\n<for> When <name> is defeated: Draw the topmost <t>Hex</t> treachery in the encounter discard pile.",
@@ -1923,7 +1888,7 @@
         },
         {
             "name": "Patricia Simms",
-            "id": "8770fded-fe3b-4719-a748-7b47a25b2bc1",
+            "id": "NOV-Patricia-Simms-1",
             "project_number": 353,
             "front": {
                 "attack": "2",
@@ -1946,14 +1911,31 @@
                 "victory": "Victory 1."
             },
             "back": {
-                "type": "encounter"
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "<dash>",
+                "encounter_icon": "./images/suspiria 3.png",
+                "flavor_text": "\"Names which begin with the letter 'S' are the names of snakes,\" babbles Patricia, her knees pressed against her chest. \"Darkness, Tears, and Sighs. I could explain everything to you, but I think it would be wrong.\"",
+                "illustration": "./images/pi-pei-20230410.jpg",
+                "illustration_pan_x": 98,
+                "illustration_pan_y": 21,
+                "illustration_scale": 0.76,
+                "illustrator": "Illus. Pi Pei",
+                "level": "None",
+                "subtitle": "Student of Drama",
+                "text": "<action>: Test <willpower> + <combat> (8) to attempt to shake Patricia out of her trance. As an additional cost, you may spend any number of actions when initiating this test. For each additional action spent, reduce the difficulty of this test by 3. If you succeed, flip this card over.",
+                "title": "<unique><name>",
+                "traits": "Performer.",
+                "type": "asset",
+                "victory": "Victory 1."
             },
             "encounter_number": "2",
             "encounter_set": "c93039cf-9f53-48cb-929d-5c27df13616b"
         },
         {
             "name": "Sarah Pierce",
-            "id": "30dd69e9-149d-4200-9b4d-989b66c46941",
+            "id": "NOV-Sarah-Pierce-2",
             "project_number": 354,
             "front": {
                 "attack": "4",
@@ -1976,14 +1958,31 @@
                 "victory": "Victory 1."
             },
             "back": {
-                "type": "encounter"
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "<dash>",
+                "encounter_icon": "./images/suspiria 3.png",
+                "flavor_text": "You discover Sarah with her cheek pressed against the wallpaper, humming a haunting melody into the corner. When you coax her around, her glazed and bewildered eyes dilate in the light.",
+                "illustration": "./images/tumblr_4f45e1f9beb387bc0281759b04ca8579_f87137e3_1280.jpg",
+                "illustration_pan_x": 121,
+                "illustration_pan_y": -132,
+                "illustration_scale": 1.1188,
+                "illustrator": "Illus. Adriano do Couto",
+                "level": "None",
+                "subtitle": "Student of Music",
+                "text": "<action>: Test <willpower> + <intellect> (8) to attempt to shake Sarah out of her trance. As an additional cost, you may spend any number of actions when initiating this test. For each additional action spent, reduce the difficulty of this test by 3. If you succeed, flip this card over.",
+                "title": "<unique><name>",
+                "traits": "Performer.",
+                "type": "asset",
+                "victory": "Victory 1."
             },
             "encounter_number": "3",
             "encounter_set": "c93039cf-9f53-48cb-929d-5c27df13616b"
         },
         {
             "name": "Olga Safronova",
-            "id": "be353840-2429-4120-8580-3c48bab292c8",
+            "id": "NOV-Olga Safronova-1",
             "project_number": 352,
             "front": {
                 "attack": "2",
@@ -2006,7 +2005,25 @@
                 "victory": "Victory 1."
             },
             "back": {
-                "type": "encounter"
+                "classes": [
+                    "neutral"
+                ],
+                "collection_number": "<exn>",
+                "cost": "<dash>",
+                "encounter_icon": "./images/suspiria 3.png",
+                "flavor_text": "Olga twirls about the room like a marionette on invisible strings, \neach movement more erratic and jarring than the next. \nFresh blood seeps through the soles of her ballet slippers.",
+                "illustration": "./images/kemwer_by_atenebris_dev3gsh-fullview.jpg",
+                "illustration_pan_x": -148,
+                "illustration_pan_y": 88,
+                "illustration_scale": 1.8,
+                "illustrator": "Illus. Maria Zolotukhina",
+                "level": "None",
+                "subtitle": "Student of Dance",
+                "text": "<action>: Test <willpower> + <agility> (8) to attempt to shake Olga out of her trance. As an additional cost, you may spend any number of actions when initiating this test. For each additional action spent, reduce the difficulty of this test by 3. If you succeed, flip this card over.",
+                "title": "<unique><name>",
+                "traits": "Performer.",
+                "type": "asset",
+                "victory": "Victory 1."
             },
             "encounter_number": "1",
             "encounter_set": "c93039cf-9f53-48cb-929d-5c27df13616b"
@@ -3802,7 +3819,7 @@
             "id": "bea583b2-ec3f-4252-b845-696e0ef56c36",
             "project_number": 78,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "You're itching to get into the Headmistress' chambers, but her door is much sturdier than it looks. Maybe one of the students can help you find a key, if you can find any who still have their wits about them.",
                 "illustration": "./images/tommy-arnold-arnold-ghostlychords-p-full.jpg",
                 "illustration_pan_x": 891,
@@ -3831,9 +3848,9 @@
                 "clues": "3<per>",
                 "flavor_text": "Thanks to Gigi's foresight, slipping into Nussbaum Academy is a breeze. If there's any dirt on Madame Giuliano here, finding it should be a walk in the park; if you didn't know better, you'd think school was out for the season.\nSo why can't you shake this nagging feeling of unease?",
                 "illustration": "./images/frozensoba-18907f18-bf3d-4dcb-9b7e-834e902f7573.jpg",
-                "illustration_pan_x": 985.0,
-                "illustration_pan_y": 36.0,
-                "illustration_scale": 0.953,
+                "illustration_pan_x": 923.0,
+                "illustration_pan_y": 15.0,
+                "illustration_scale": 1.0,
                 "illustrator": "Illus. Frozensoba",
                 "index": "1a",
                 "level": "None",
@@ -3851,7 +3868,7 @@
         },
         {
             "name": "Dancing with Death",
-            "id": "0cfe8cb3-0343-4a96-891f-44e1439e51c1",
+            "id": "1de2b0f2-dc0d-4846-9801-14b93576a017-Dancing-with-Death",
             "project_number": 75,
             "front": {
                 "entries": [
@@ -3931,7 +3948,7 @@
             "id": "555a4fb1-24e9-4797-ac40-e236e9c63df6",
             "project_number": 79,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "Of all the things you expected to find in the depths of Nussbaum Academy, a coven of murderous witches wasn’t on the list. Gigi may have put a stop to their ritual, but you still need to get out of this place, and fast -- before you end up as one of their sacrifices, as well.",
                 "illustration": "./images/8329cc14f715f7e1e86c4a1b72116153.jpg",
                 "illustration_pan_x": 877.0,
@@ -3965,8 +3982,8 @@
                 "health": "2",
                 "horror": 1,
                 "illustration": "./images/GJEYFUaXgAAcMMH.jpg",
-                "illustration_pan_x": -99,
-                "illustration_pan_y": 331,
+                "illustration_pan_x": -656.0,
+                "illustration_pan_y": 52.0,
                 "illustration_rotation": 35.26,
                 "illustration_scale": 0.6514,
                 "illustrator": "Illus. Corey Brickley",
@@ -3983,7 +4000,7 @@
         },
         {
             "name": "Gigi Giuliano",
-            "id": "9026b2cb-c4a2-4206-9bf7-7609385b9154",
+            "id": "9026b2cb-c4a2-4206-9bf7-7609385b9154-Gigi-Giuliano",
             "project_number": 98,
             "front": {
                 "attack": "4",
@@ -4059,7 +4076,7 @@
         },
         {
             "name": "Spellbound Soloist",
-            "id": "030e145d-aa94-40dd-9be7-bfb970292f57",
+            "id": "9026b2cb-c4a2-4206-9bf7-7609385b9154-Spellbound-Soloist",
             "amount": 2,
             "project_number": 100,
             "front": {
@@ -4070,10 +4087,10 @@
                 "health": "2",
                 "horror": 0,
                 "illustration": "./images/alexis-franklin-12-28-16-2.jpg",
-                "illustration_pan_x": -334,
-                "illustration_pan_y": 331,
+                "illustration_pan_x": -529.0,
+                "illustration_pan_y": 226.0,
                 "illustration_rotation": -15.71,
-                "illustration_scale": 1.36,
+                "illustration_scale": 1.2,
                 "illustrator": "Illus. Alexis Franklin",
                 "level": "None",
                 "text": "Alert. Patrol (Clockwise.)\n<spawn> Private Recital Chamber (<i>Otherwise, Performance Hall.</i>)\n<for> After <name> resolves her patrol keyword during the enemy phase, if she is unengaged: Resolve her patrol keyword again. (Limit once per round.)",
@@ -4104,7 +4121,7 @@
                 "illustration_scale": 0.844,
                 "illustrator": "Illus. Maena Paillet",
                 "level": "None",
-                "text": "<spawn> Connecting Location.\nAloof. Jinxed. Patrol (Counterclockwise.)\nAs an additional cost to enter <name>'s location, you must either (choose one):\n- Spend 1 additional action\n- Place 1 doom on <name> and \n  resolve her patrol keyword.",
+                "text": "<spawn> Connecting Location.\nAloof. Jinxed. Patrol (Counterclockwise.)\nAs an additional cost to enter <name>'s location, you must either (choose one):\n- Spend 1 additional action\n- Place 1 doom on <name> and  resolve her patrol keyword.",
                 "traits": "Humanoid. Performer. Bewitched.",
                 "type": "enemy"
             },
@@ -4225,10 +4242,6 @@
                 "connection": "<copy>",
                 "connections": "<copy>",
                 "flavor_text": "Performances in Nussbaum Academy's theatre hall are usually reserved for guest artists, or for productions in honor of visiting dignitaries. It's rare to see a student allowed on its beautiful stage.",
-                "illustration": "./images/wp111871111.png",
-                "illustration_pan_x": -140,
-                "illustration_pan_y": 240,
-                "illustration_scale": 2.75,
                 "traits": "Academy.",
                 "type": "location_back"
             },
@@ -4379,7 +4392,7 @@
             "project_number": 85,
             "front": {
                 "clues": "2<per>",
-                "connection": "slashalt",
+                "connection": "slash_alt",
                 "connections": [
                     "star"
                 ],
@@ -4546,7 +4559,7 @@
         },
         {
             "name": "Patricia Simms",
-            "id": "b62f2ef3-8745-4c6d-8aab-575dd426a5eb",
+            "id": "NOV-Patricia-Simms-2",
             "project_number": 95,
             "front": {
                 "classes": [
@@ -4568,34 +4581,23 @@
                 "victory": "Victory 1."
             },
             "back": {
-                "type": "player"
+                "name": "Patricia's Rescue",
+                "collection_number": "<exn>b",
+                "text": "::: blockquote\n“Step aside, toots,” Gigi says, tired of Patricia’s hysterics. She steps up, her voice sharp and cutting. “Listen here, Missy! You think you’re the first little girl to ever be scared of somethin’? Well, I’ve got news for you!”\nSomething about the shrill, nasal edge of Gigi’s voice as she berates the girl manages to slice through Patricia’s trance. Dazed, Patricia blinks, then thanks you both for pulling her out of it. She quickly tells you about a secret key to the Headmistress’ office that she's tucked away, in case you can help save Madame Pappenheimer from whatever horrors have overcome the school. As Patricia runs off, Gigi smirks, self-satisfied. “See?” she says. “Nothin’ to it!”\n:::\nGather one of the set-aside keys and put it three locations away from you counter-clockwise (skipping the Headmistress' Chambers). Remember that you may use a <free> action to pick up a key on a location with no clues on it.\nFlip this card over and add Patricia Simms to the victory display.",
+                "type": "story"
             },
             "encounter_number": "21",
             "encounter_set": "722f0380-3e4d-40a2-a63f-d8e2a3685406"
         },
         {
-            "name": "Olga's Rescue",
-            "id": "f8cea2a5-0760-4611-bbad-46817b051e38",
-            "project_number": 100,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\nYou grab Olga by the shoulders and shake her as hard as you can. It takes effort, but you are finally able to pull her from the trance before she dances herself to death. “Thanks,” she wheezes, letting her body sag against you. You cut to the chase, asking if she can help you break into the Headmistress’ office. She shakes her head, too exhausted to do more than think about escaping from the academy. She does, however, let you know that she's hidden one of the keys to Madame Pappenheimer's office elsewhere in the academy.\n:::\nGather one of the set-aside keys and put it three locations away from you clockwise (skipping the Headmistress' Chambers). Remember that you may use a <free> action to pick up a key on a location with no clues on it.\nFlip this card over and add Olga Safronova to the victory display.\n::: hr",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "35",
-            "encounter_set": "722f0380-3e4d-40a2-a63f-d8e2a3685406"
-        },
-        {
             "name": "Olga Safronova",
-            "id": "3f631828-8232-40ae-a1ff-ce95a04b21dd",
+            "id": "NOV-Olga Safronova-2",
             "project_number": 94,
             "front": {
                 "classes": [
                     "neutral"
                 ],
+                "collection_number": "<exn>",
                 "cost": "<dash>",
                 "flavor_text": "Olga twirls about the room like a marionette on invisible strings, \neach movement more erratic and jarring than the next. \nFresh blood seeps through the soles of her ballet slippers.",
                 "illustration": "./images/kemwer_by_atenebris_dev3gsh-fullview.jpg",
@@ -4612,14 +4614,17 @@
                 "victory": "Victory 1."
             },
             "back": {
-                "type": "player"
+                "name": "Olga's Rescue",
+                "collection_number": "<exn>b",
+                "text": "::: blockquote\nYou grab Olga by the shoulders and shake her as hard as you can. It takes effort, but you are finally able to pull her from the trance before she dances herself to death. “Thanks,” she wheezes, letting her body sag against you. You cut to the chase, asking if she can help you break into the Headmistress’ office. She shakes her head, too exhausted to do more than think about escaping from the academy. She does, however, let you know that she's hidden one of the keys to Madame Pappenheimer's office elsewhere in the academy.\n:::\nGather one of the set-aside keys and put it three locations away from you clockwise (skipping the Headmistress' Chambers). Remember that you may use a <free> action to pick up a key on a location with no clues on it.\nFlip this card over and add Olga Safronova to the victory display.",
+                "type": "story"
             },
             "encounter_number": "20",
             "encounter_set": "722f0380-3e4d-40a2-a63f-d8e2a3685406"
         },
         {
             "name": "Sarah Pierce",
-            "id": "32ac6ff0-e428-4907-b387-720ba349119f",
+            "id": "NOV-Sarah-Pierce-1",
             "project_number": 96,
             "front": {
                 "classes": [
@@ -4641,44 +4646,17 @@
                 "victory": "Victory 1."
             },
             "back": {
-                "type": "player"
+                "name": "Sarah's Rescue",
+                "collection_number": "<exn>b",
+                "text": "::: blockquote\nWith some effort, you manage to snap Sarah out of her trance. Her voice is raspy and hoarse, worn thin from hours spent singing a haunting, mournful melody she can barely recall. You urge her to get out of the school -- fast. “But wait,” she whispers, her voice tiny and strained. “If you need to find the Headmistress, I’ve hidden a key where no one else will think to look…”\n:::\nGather one of the set-aside keys and put it at The Performance Hall. Remember that you may use a <free> action to pick up a key on a location with no clues on it.\nFlip this card over and add Sarah Pierce to the victory display.",
+                "type": "story"
             },
             "encounter_number": "22",
             "encounter_set": "722f0380-3e4d-40a2-a63f-d8e2a3685406"
         },
         {
-            "name": "Patricia's Rescue",
-            "id": "3f5d62e3-b2bc-4603-9db7-f21ed58c09bf",
-            "project_number": 101,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\n“Step aside, toots,” Gigi says, tired of Patricia’s hysterics. She steps up, her voice sharp and cutting. “Listen here, Missy! You think you’re the first little girl to ever be scared of somethin’? Well, I’ve got news for you!”\nSomething about the shrill, nasal edge of Gigi’s voice as she berates the girl manages to slice through Patricia’s trance. Dazed, Patricia blinks, then thanks you both for pulling her out of it. She quickly tells you about a secret key to the Headmistress’ office that she's tucked away, in case you can help save Madame Pappenheimer from whatever horrors have overcome the school. As Patricia runs off, Gigi smirks, self-satisfied. “See?” she says. “Nothin’ to it!”\n:::\nGather one of the set-aside keys and put it three locations away from you counter-clockwise (skipping the Headmistress' Chambers). Remember that you may use a <free> action to pick up a key on a location with no clues on it.\nFlip this card over and add Patricia Simms to the victory display.\n::: hr",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "36",
-            "encounter_set": "722f0380-3e4d-40a2-a63f-d8e2a3685406"
-        },
-        {
-            "name": "Sarah's Rescue",
-            "id": "396024a0-7428-42a1-b120-c67ed329dad0",
-            "project_number": 102,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\nWith some effort, you manage to snap Sarah out of her trance. Her voice is raspy and hoarse, worn thin from hours spent singing a haunting, mournful melody she can barely recall. You urge her to get out of the school -- fast. “But wait,” she whispers, her voice tiny and strained. “If you need to find the Headmistress, I’ve hidden a key where no one else will think to look…”\n:::\nGather one of the set-aside keys and put it at The Performance Hall. Remember that you may use a <free> action to pick up a key on a location with no clues on it.\nFlip this card over and add Sarah Pierce to the victory display.\n::: hr",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "37",
-            "encounter_set": "722f0380-3e4d-40a2-a63f-d8e2a3685406"
-        },
-        {
             "name": "Blanche Pappenheimer",
-            "id": "9050c1d7-3c7a-49e4-b4e6-9151b973554f",
+            "id": "NOV-Blanche-Pappenheimer",
             "project_number": 92,
             "front": {
                 "attack": "3",
@@ -13216,7 +13194,7 @@
                 {
                     "name": "Scenario III: The Teachings of Aradia",
                     "id": "d2f995b7",
-                    "encounter_set_id": "722f0380-3e4d-40a2-a63f-d8e2a3685406",
+                    "encounter_set_id": "cb095f17-f52b-411d-9e12-71effe8a1c74",
                     "markdown": "## Scenario III: The Teachings of Aradia\n\n**Intro 1:** *The bleak, alien expanse that stretches out before you is something out of a nightmare. Icy winds lash against your face as you struggle to orient yourself in this barren, rain-slick wasteland. Your ability to see through the darkness comes in flashes, illuminated only by the distant flicker of lightning from the empty sky above. Maddalena, who stood beside you only moments ago in the comfort of your room, is nowhere to be found.*\n\n- If an investigator in the campaign has the [[Dreamer]], [[Sorcerer]], or [[Witch]] trait, choose one of them to read **Deja Vu** below. Otherwise, skip to **Intro 2.**\n\n:::codex\n<div style = \"margin-top: -2px\"></div>\n**Deja Vu:** <i>There’s something about this strange place that strikes you as oddly familiar. You’re no stranger to the otherworldly, and there's a strange quality in the tension of the air that reminds you of the lands just beyond the veil of sleep -- similar, somehow, but distinct enough to make you deeply uncomfortable. You’re experienced enough in the occult arts to know when you’ve crossed that particular threshold, and you’re quite sure that you're awake.\n\nBut if you aren't in the Dreamlands, then where?</i>\n\n- Search your deck for an asset that takes up at least 1 arcane slot. You may put that asset into play, at no cost.<br>Proceed to **Intro 2.**\n<div style=\"margin-bottom: -7px\"></div>\n:::\n\n<br>\n**Intro 2:** <i>Another flash of lightning illuminates the sky, and you see it -- the unmistakable silhouette of a white owl, perched atop an outcropping of jagged stone nearby. As you strain to get a better look at it, the first sign of life in this desolate place, Maddalena's voice rings out in your mind as clearly as a bell.\n\n\"Ah, good. I've found you,\" she says. \"Follow the owl.\"</i>\n\n- Proceed to **Setup.**\n\n:::image-fade-bottom 100% 130mm top\n./images/maena-paillet-sea.jpg\n:::\n\n<div style = \"break-after: column\"></div>\n\n### Setup\n<div style=\"margin-top: 7px\"></div>\n\n- Gather all cards from the following encounter sets: *[encounter:cb095f17-f52b-411d-9e12-71effe8a1c74:name], [encounter:096899cc-f3a5-422a-9fd9-85cd764cbdd1:name], [encounter:476d14fd-504e-4386-b25b-9f76f7fc6e39:name], [encounter:62eca901-c197-446d-a02f-c1b0046ad8a6:name], [encounter:c10aa570-70e9-486c-97f6-90a0c9a17638:name],* and *[encounter:ddd61225-4ebc-493e-b4a8-6dfd1ce3d564:name].* These sets are indicated by the following icons:\n\n:::center\n[encounter:cb095f17-f52b-411d-9e12-71effe8a1c74:icon]\n[encounter:096899cc-f3a5-422a-9fd9-85cd764cbdd1:icon]\n[encounter:476d14fd-504e-4386-b25b-9f76f7fc6e39:icon]\n[encounter:62eca901-c197-446d-a02f-c1b0046ad8a6:icon]\n[encounter:c10aa570-70e9-486c-97f6-90a0c9a17638:icon]\n[encounter:ddd61225-4ebc-493e-b4a8-6dfd1ce3d564:icon]\n:::\n\n- Put Primordial Chaos into play. Each investigator begins play at Primordial Chaos.\n- Set [card:3b8e9efb-7ce3-4f2c-9db1-e406faec90f4:name], [card:0d1c72a2-2f28-4c28-9eba-c4591cb979ff:name], and [card:d93aaf3b-9e1b-40b7-aead-864946344968:name] locations aside, out of play.\n- Set the Maddalena Talenti and Great Prince Stolas story assets and each weakness from The Teachings of Aradia encounter set aside, out of play.\n- Shuffle each copy of the A Place Unfixed from Time locations together and choose 2 at random to remove from the game. Then, set the remaining locations aside, out of play.\n- Randomly shuffle the Thomas De Quincey enemy along with 4<investigator> of the 15 [[Reflection]] enemies from *The Teachings of Aradia* encounter set together to create the deck of Reflection enemies. Remove each [[Reflection]] enemy not included in this deck from the game.\n- Set the deck of Reflection enemies aside, out of play, along with the Shattered Reflections story card.\n- Construct the act and agenda decks.\n- Shuffle the remaining encounter cards to complete the encounter deck.\n- You are now ready to begin.\n\n:::location\nVeiled\n:::\n<div style=\"margin-bottom: -10px\"></div>\n\nMany of the locations in both The Teachings of Aradia and subsequent scenarios in the campaign will have the veiled keyword. Instead of an unrevealed side, these locations have story cards on their reverse sides.\n\nWhenever a location with the veiled keyword enters play (including during setup), place clues on that location equal to its clue value, as normal. This keyword represents that a location contains unknown lore or assistance that must be sought out by the investigators before it can be of use to them.\n\nAs a <free> ability, an investigator at a veiled location with no clues on it may flip that location over, resolving the text on its other side.\n\n**Once a veiled location has been flipped over and its story text has been read, it cannot be flipped over again for the remainder of the game unless otherwise noted.**\n\n<br>\n\n:::standalone\n## Standalone Mode\n<div style=\"margin-top: -2px\"></div>\n\nIf you are playing in Standalone Mode and do not wish to refer to any other setup or resolutions, you may use the information below when setting up and playing this scenario:\n\n- Assemble the chaos bag using the following tokens:<br>\n+1, 0, –1, –1, –2, –2, –2, –3, –3, –4, <skull>, <skull>, <tablet>, <tablet>, <cultist>, <cultist> <elder_thing>,<elder_thing>, <elder_sign>, <auto_fail>.\n<div style=\"margin-bottom: -7px\"></div>\n:::\n\n<br>\n\n\n:::image-fade-block 100% 135mm center\n./images/betty-jiang-fqzb2qdvgammliw.jpg\n:::\n\n<div style = \"break-after: column;\"></div>\n\n:::resolution\n## DO NOT READ<br><div style=\"font-size:17px;\">until the end of the scenario\n<div style=\"margin-top: 5px\"></div>\n\n**If no resolution was reached because each investigator was defeated, and it was Act 1 when the scenario ended:** Skip to **Resolution 2.**\n\n**If no resolution was reached because each investigator was defeated, and it was Act 2 when the scenario ended:** Skip to **Resolution 3.**\n\n**Resolution 1:** <i>Through sheer grit and determination, you have managed to fend off the relentless assault of the Three Mothers' thralls. You find Maddalena slumped against a wall, and though her face is pale and drawn from exhaustion, she wears a smug grin. \"I knew I was right to bet on you,\" she says pridefully, as if she had not just spent the bulk of her strength to maintain the barrier around her sanctuary.\n\n\"There is no turning back now,\" she says, pulling herself to her feet. \"The Three Mothers know you. They will come for you, and they will stop at nothing until they claim you, or your life... both, perhaps, should they feel particularly offended. They do so like to take offense, you know.\" Maddalena produces a piece of chalk from her pocket and begins to sketch a complex pattern upon the wall. \"We return to my original plan, then,\" She says, continuing her work. \"We eliminate the Three Mothers once and for all, before they can claim their vengeance upon you.\"\n\nIt's hard not to feel overwhelmed by doubt when you ask Maddalena how she expects you to contend against the Three Mothers -- entities that she herself claims are immortal and endless. With a wave of her hand, Maddalena's owl companion swoops down to perch on your shoulder. \"Stolas is a capricious little thing, but he will aid you as long as I wish him to,\" she explains. \"Through his eyes, I will protect you from harm and guide your hand.\" With a flourish, Maddalena completes her drawing and a shimmering portal appears in its place. The familiar image of your room is visible just beyond the threshold.\n\n\"Time presses on. Return home and make your preparations, as I shall do here. Learn as much as you can about the Three Mothers. You will find that they are not without their weaknesses.\"\n\nYou feel a sudden pang of regret -- regret for ever breaking the seal on that letter. It's a feeling you've become all too familiar with since that innocuous invitation arrived. You'd been promised a simple evening out on the town, and now the peril you find yourself in is beyond anything you could have imagined. Three immortal, powerful witches are lurking out there in the darkness, and thanks to Maddalena's scheming, you've become a pawn in her deadly game against them -- a game you cannot help but play, and one you have little chance of winning. You step through the portal home, and Maddalena calls out as it closes behind you. \"Trust in me,\" she says, and the steady confidence in her voice is almost enough to soothe your fears. \"I will see you through this storm.\"</i>\n\n- Record in your campaign log that \"*The Long Quiet Stands*.\"\n- One investigator must add the Great Prince Stolas: 36th Spirit of the Ars Goetia story asset to their deck. This card does not count toward their deck size.\n- Each investigator earns the Victory X value of each card in the Victory Display.\n- Each investigator earns 3 bonus experience for sealing all 6 paths to The Long Quiet.\n- The mystery continues in **Interlude III: The Three Mothers.**\n\n<div style= \"column-span: all; position: relative; height: 90mm;\"><img src=\"{./images/Screenshot_4.jpg}\" style= \"position: absolute; top: 0mm; left:50%; transform: translateX(-50%); width:190mm; z-index:-1;\"></div>\n\n**Resolution 2:** <i>You wake to the sound of rain pounding against the earth. Your surroundings slowly come into focus: you are propped up against an unmarked headstone in the desolate potter's field just north of West Derby Street. You try to piece together the events that led you here. The last thing you remember was chasing after Maddalena's owl, through that terrible, cold expanse. Had that been a dream?\n\nA flash of lightning cracks the sky, and déjà vu strikes like a slap across your face. There is Maddalena's owl, perched on a broken stone cross not twenty yards away. It swoops down, landing in front of you on the rain-soaked dirt. Not a dream, then.\n\nThe owl stares up at you with its beady eyes, and Maddalena's voice rings out once more in your mind. \"Time is running short,\" she says, her voice tinged with urgency. \"I have misplayed my hand, and now we are all in great danger. I... am sorry.\"\n\n\"I will do my best to guide you. If you wish to survive, you must know your enemy. Learn as much as you can about the Three Mothers -- they are your pursuers, and they will not stop until you are dead. Take my Familiar, Stolas; I -- \" Maddalena's voice falters, distracted. \"I must go.\"\n\nThe rain pelts down relentlessly from the sky above, soaking you to the bone. What in the world has this woman dragged you into? You pull yourself to your feet, and Maddalena's owl -- Stolas, apparently -- flutters up to perch upon your shoulder. As bewildered as you are, Maddalena's warning was clear: whoever or whatever the Three Mothers are, they mean you harm, and you must learn as much as you can about the Three Mothers before they catch you unprepared.</i>\n\n- Record in your campaign log that \"*The Long Quiet Fell*.\" Randomly add 1 <cultist>, 1 <tablet>, or 1 <elder_thing> to the chaos bag for the remainder of the campaign.\n- One investigator must add the Great Prince Stolas: 36th Spirit of the Ars Goetia story asset to their deck. This card does not count toward their deck size.\n- Each investigator earns the Victory X value of each card in the Victory Display.\n- The mystery continues in **Interlude III: The Three Mothers.**\n\n<div style = \"break-after: column\"></div>\n\n**Resolution 3:** <i>With a resounding groan, the barrier protecting the Long Quiet gives way. It collapses with a crash, and torrential rain and biting wind are unleashed upon the sanctuary's halls. With the wards broken, the phantasmal spectres drawn from the abyss begin to drift toward the interior of the sanctum. The Long Quiet has been lost.\n\n\"No,\" Maddalena gasps, her breath ragged with exhaustion. Despite her weariness, she bursts into feverish, mysterious chanting as she hastily etches a complex pattern onto the stone wall beside you with a piece of chalk. \"The Three Mothers know you now,\" she says, her voice tense with urgency. \"They will find you and kill you one thousand times over, unless you do exactly as I say. Take my familiar, Stolas; return to your world and arm yourself with knowledge. If you wish to survive, you must know them, in turn.\" Maddalena completes her drawing with a final flourish, and a shimmering portal appears in its place. Beyond lies the familiar sight of your own room. \"Move quickly. I'll assist as best I can, but you cannot stay here. They'll be upon us before long -- but I must remain here. The Long Quiet cannot be allowed to fall.\"\n\nWith Maddalena's owl perched on your shoulder, she gives you a solemn push through the portal before it seals shut behind you. Her parting words echo in your mind as you cross the threshold: \"I'm sorry. I did not want this.\"</i>\n\n- Record in your campaign log that \"*Maddalena is defending the Long Quiet*.\" Randomly add 1 <cultist>, 1 <tablet>, or 1 <elder_thing> to the chaos bag for the remainder of the campaign.\n- One investigator must add the Great Prince Stolas: 36th Spirit of the Ars Goetia story asset to their deck. This card does not count toward their deck size.\n- Each investigator earns the Victory X value of each card in the Victory Display.\n- Each investigator earns 1 bonus experience for every 2 <t>Reflection</t> locations in the victory display.\n- The mystery continues in **Interlude III: The Three Mothers.**",
                     "type": "scenario"
                 },
@@ -13243,7 +13221,7 @@
                 {
                     "name": "Scenario IV-C: A Chorus of Suffering",
                     "id": "89f911d2",
-                    "encounter_set_id": "773b11db-abc0-4ebe-a2ea-04421de19739",
+                    "encounter_set_id": "8f792fcd-5f51-441c-8621-e9d55122a2f2",
                     "markdown": "## Scenario IV-C: A Chorus of Suffering\n\n:::image-fade-bottom 100% 97mm center\n./images/LaBaia-1024x822.jpg\n:::\n\n**Intro 1:** <i>On a day like this, Naples looks like something out of a dream. An impossibly blue sky hangs over the shimmering bay, and your fellow passengers chatter pleasantly amongst themselves as they disembark from your train at Napoli Campi Flegrei station. The gentle sea breeze and beautiful atmosphere are almost enough to make you forget why you came here -- to find one of the three witches that want your head on a platter. Almost, but not quite.</i>\n\n- Check your campaign log. The investigators must decide: *(Choose one.)*\n:::bullet\n- If *you had a prophetic dream,* proceed to **Intro 2.**\n- If *you discovered Ana Giuliano's link to Amalia Verdi,* skip to **Intro 3.**\n- If *Dr. Armitage taught you about the Three Mothers,* skip to **Intro 4.**\n- If *Anna Kaslow directed you toward an old colleague*, skip to **Intro 5.**\n- If *Maddalena guides your path*, skip to **Intro 6.**\n:::\n\n**Intro 2:** <i>From the station, it’s a quick cab ride up to Vomero Hill. There were no buildings in your vision, and the walnut tree was smaller, younger. But as you squint toward the horizon, you're sure this is the place. You lean against the old walnut tree, staring out over the city and across the bay, and wonder -- not for the first time -- if you've lost your mind chasing this half-baked vision across the sea.\n\nYou weren't sure what you expected to happen when you got here, but when your vision suddenly dims and the world turns to shades of gray, you're certain that this wasn't it. A storm of biblical proportions has swallowed Naples. The city below you drowns under the downpour, as enormous waves from the bay swallow entire streets. The walnut tree behind you cracks under the pounding rain and topples, missing you by inches. You can only watch in horror as the city sinks beneath the flood -- except for one building, untouched by the storm. A theater.\n\nAs quickly as it came, the vision is gone. The sun is back, warm on your skin. Everything is as it was -- including the theater from your vision, down in the San Ferdinando district. You narrow your eyes. Your last vision had you cross the globe to see it through -- at least this one isn't asking you to travel quite so far.</i>\n\n- You begin the scenario at Deluge Level 1.\n- Skip to **Intro 6.**\n\n<div style = \"break-after: column\"></div>\n\n**Intro 3:** <i>Your friends in the underworld have provided you with plenty of information on Amalia Verdi to review over the course of your long train ride. A distant relation of the late and great Giuseppe Verdi, Amalia is twenty-three years old and a rising star in the world of opera. Her voice has taken much of Europe by storm, but you know her success isn't simply due to her natural talent. Amalia's management has been bankrolled almost entirely by her mentor, Madame Ana Giuliano. Of course, you know that Giuliano hasn't been funnelling all of the cash she's gleaned from the Boston Mob into this girl's career out of the goodness of her heart. No, whatever Madame Giuliano’s endgame is, it’s got nothing to do with music. You just don't know what that is, yet.\n\nAmalia is set to perform at the Teatro di San Carlo for the next month, taking on the role of a lifetime -- Brunnhilde, in Wagner’s Die Walküre. Getting a face-to-face with her won’t be easy, but you need to figure out the truth behind her connection to Giuliano if you have any hope of figuring out how to stop the Three Mothers.</i>\n\n- At the beginning of the game, the Lead Investigator draws the top card of the Deck of Burdens and places that card in their threat area.\n- Skip to **Intro 6.**\n\n**Intro 4:** <i>Your borrowed copy of Our Ladies of Sorrow sits comfortably in your luggage as you think back to the evening you and Dr. Armitage had spent poring over its contents. Brother Ross’s writings on Mater Lachrymarum -- the Mother of Tears, the most powerful of the Sorrows -- were fevered, as though the very act of putting quill to parchment strained his sanity. In a trembling hand, Ross had written of a place where “the Weeping Mother reigns supreme -- from whose tears the witches are born, who spit in the face of Aradia, the rightful heir; who defiles the sacred walnut tree.” The place he named was Benevento, a city long thought of as the epicenter of witchcraft in medieval Europe. Yet when you presented the revelation to Dr. Armitage, you found him skeptical you'd find Mater Lachrymarum there today.\n\n\"You see, between the 15th and 17th centuries the Church launched brutal witch hunts in Benevento, determined to wipe out the covens that had taken root there. Many were caught, tortured, and executed, but many more survived. The witches of Benevento didn’t die off -- they simply moved.\" Armitage tapped a map of Italy spread out on the table before you for emphasis, before moving his finger south, to point at the city of Naples. \"Benevento may have been where witchcraft began, but Naples is where it still thrives. If Mater Lachrymarum is to be found anywhere in Italy, it’s there.\"</i>\n\n- Skip to **Intro 6.**\n\n\n**Intro 5:** <i>The last words you shared with Anna Kaslow still echo in your mind. Her voice had taken on a somber tone when the time came for her to divulge what she knew about Mater Lachrymarum, the most powerful of the Three Mothers. \"It’s been a long time since I dared to speak her name,\" Anna had said, taking a sip of long-cold tea. \"You think you understand you're dealing with? You don't. I wasn’t just a follower, you know. I wasn’t some starry-eyed devotee offering up empty prayers. No... I was her disciple. I belonged to her. A daughter of sorrow. When you’ve lived with nothing but pain and grief, the idea of surrendering to it, of letting it consume you... it can be seductive. She comes for the broken, the bereaved. And when she does...\"\n\n\"I lived in her grasp for years. Decades, maybe. Time doesn’t work the same when you're under her influence. You lose yourself...\" Anna's expression had become distant, as though she was reliving those terrible years all over again. \"...You know, I used to think I’d won my freedom, fair and square. That I’d somehow survived, when so many others hadn't. But maybe she only let me leave so I could tell you this story. So I'd warn you... and so she can enjoy your failure that much more.” Anna stood slowly, her voice barely more than a whisper. \"If you’re searching for her, you'll find her in Italy -- in Naples. But you won’t be facing a witch. You’ll be facing the embodiment of despair itself. And you won't survive.\"\n\nAnna offered you one last smile before pushing open the tiny door of her shop. \"Now, get out. And don't ever come back.\"</i>\n\n- Proceed to **Intro 6.**\n\n**Intro 6:** <i>The facade of the Teatro di San Carlo glitters like starlight in the fading evening light. You've managed to secure the last remaining tickets for this evening's performance of Wagner's Die Walküre. The halls inside are lined with posters -- rich, colorful illustrations of the evening’s performers. Most of them showcase the beautiful, haunting image of this evening's Brunnhilde: the opera star Amalia Verdi, her face beautiful and serene. As you take your seats and the curtain rises, the hum of excitement that fills the theatre begins to reach a boiling point. You're not sure what to expect from the performance, but enjoying the show isn't your aim -- your plan is to search the theatre from top to bottom in search of Mater Lachrymarum once the show is over.\n\nWhile the performance progresses to its second act, your chest begins to tighten, and a sharp pain lances through your temples. At first, you think it’s the music -- but no, this is something else. The pain is unbearable. From the corner of your vision, you glimpse a figure offstage, watching Amalia's performance with hungry eyes. You strain to focus, but the figure flickers like an image on the edge of a dream. It’s impossible, but... could that be Ana Giuliano? The pain sharpens. Your head spins, your vision goes dark, and then -- nothing.\n\nWhen you awaken, the theater around you is no longer the gilded palace it once was -- it’s crumbling. Moss creeps up the cracked walls, and the velvet seats are slick with rot. Outside, you can see the reason for the decay. Naples lies submerged beneath a sea of black water. Only the tops of buildings remain visible above the flood. The streets, the people, all gone -- consumed by the waves. The ceiling of the theater sags under the weight of heavy rainfall, and water laps at your ankles -- and it is rising. Rapidly.\n\nAnd somewhere, echoing through the hollowed-out theater, you hear a voice. Amalia’s voice, sweet and lilting. She’s singing. “Confess your sins,” she echoes, beckoning. “Lay down your burdens.”\n\nThe water is up to your knees now. You have to move.</i>\n\n- Check your campaign log. If *Gigi Giuliano is assisting the investigation*, proceed to **Intro 7.**\n- Otherwise, skip to **Setup.**\n\n<div style = \"break-after: column\"></div>\n\n:::image-fade-block 100% 135mm center\n./images/F4h4Z_KXgAA-Lnd.jpg\n:::\n\n**Intro 7:** <i>Gigi stands dumbfounded, trembling, as the water rises around her. Her knuckles are white against the rotten seat in front of her. “Did you see him?” she gasps, frantic. “Did you see Jackie? He was on the stage, with her -- with Ana...!” Her voice breaks at the mention of her husband, and the woman who's led all of you into this mess. “We have to find him,” she pleads, her voice barely audible over Amalia's song. “Please. I can’t lose him now.”\n\nThere's no time for explanations, no time to question whether the things you and Gigi see are real or just another part of this nightmare. It's time to go.</i>\n\n- Search each investigator’s deck for Gigi Giuliano and put her into play under her investigator's control. She does not take up an ally slot for the remainder of this scenario.\n- Proceed to **Setup.**\n\n<br>\n\n:::standalone\n## Standalone Mode\n<div style=\"margin-top: -7px\"></div>\n\nIf you are playing in Standalone Mode and do not wish to refer to any other setup or resolutions, you may use the information below when setting up and playing this scenario:\n\n- Assemble the chaos bag using the following tokens:<br>\n+1, 0, –1, –1, –2, –2, –2, –3, –3, –4, <skull>, <skull>, <tablet>, <tablet>, <cultist>, <cultist>, <elder_thing>, <elder_thing>, <elder_thing>,<elder_thing>, <elder_sign>, <auto_fail>.\n\n- *Maddalena guides your path.*\n- You have not visited Freiburg im Breisgau.\n- You have not visited San Francisco.\n- Gigi Giuliano is not assisting the investigation.\n:::\n\n:::image-fade-top 100% 90mm center\n./images/olivier-hennart-img-3577dgv.jpg\n:::\n\n### Setup\n<div style=\"margin-top: 7px\"></div>\n\n- Gather all cards from the following encounter sets: *[encounter:8f792fcd-5f51-441c-8621-e9d55122a2f2:name], [encounter:7b09e744-9427-4d98-9894-e72519765898:name], [encounter:476d14fd-504e-4386-b25b-9f76f7fc6e39:name], [encounter:096899cc-f3a5-422a-9fd9-85cd764cbdd1:name],* and *[encounter:c10aa570-70e9-486c-97f6-90a0c9a17638:name]*. These sets are indicated by the following icons:\n\n:::center\n[encounter:8f792fcd-5f51-441c-8621-e9d55122a2f2:icon]\n[encounter:7b09e744-9427-4d98-9894-e72519765898:icon]\n[encounter:476d14fd-504e-4386-b25b-9f76f7fc6e39:icon]\n[encounter:096899cc-f3a5-422a-9fd9-85cd764cbdd1:icon]\n[encounter:c10aa570-70e9-486c-97f6-90a0c9a17638:icon]\n:::\n\n- Put the [card:af627acd-c249-48d3-9a4c-99c40db71d6a:name] location into play. Set the other <t>Otherworld</t> locations aside, out of play.\n:::indent\n:::bullet\n- Each investigator begins play at the Sunken Theatre.\n:::\n:::\n- Construct the Teatro di San Carlo. This is done by taking the set-aside [card:cbea8953-1c90-42d4-92a3-195dd235da48:name] location and 4 other randomly selected <t>Otherworld</t> locations and putting them into play.\n- Gather the 8 <t>Burden</t> Weaknesses and shuffle them together to create the Deck of Burdens. Attach one card from the Deck of Burdens to each location other than the [card:cbea8953-1c90-42d4-92a3-195dd235da48:name], face-down. Set the remaining cards in the Deck of Burdens aside.\n- Gather the [card:263ed7a3-c124-4c53-82b2-a56bd77ac670:name], [card:dc698d53-95e5-4182-93a8-462713435832:name], and [card:9be65fdb-ce78-41da-9edc-0d432a0c42d4:name] enemies and put them into play in the Depths.\n\n- Check your campaign log.\n:::indent\n:::bullet\n- If *You visited Freiburg im Breisgau*, put 1 resource token (from the token bank) on [card:263ed7a3-c124-4c53-82b2-a56bd77ac670:name] and [card:9be65fdb-ce78-41da-9edc-0d432a0c42d4:name].\n- If *You visited San Francisco*, put 1 resource token (from the token bank) on [card:263ed7a3-c124-4c53-82b2-a56bd77ac670:name] and [card:dc698d53-95e5-4182-93a8-462713435832:name].\n:::\n:::\n- Set [card:5616e28f-5bb7-43a3-81a7-10f14536c51f:name] aside, out of play, along with all remaining story assets and weaknesses included in the *[encounter:8f792fcd-5f51-441c-8621-e9d55122a2f2:name]* encounter set.\n- Construct the act deck. Set both Act 2A and 2C aside, out of play.\n- Construct the agenda deck.\n\n- Shuffle the remaining encounter cards to complete the encounter deck.\n\n- You are now ready to begin.\n<div style = \"break-after: column\"></div>\n\n### The Deluge\nThroughout this scenario, the number of resources under “The Deluge” on the scenario reference card indicates the current Deluge level. As the investigators survive the rising tides by completing Act 1, resources are added to the current Deluge level. The current Deluge level has no game effect on its own; however, some encounter card effects may change or become stronger depending on the current depth level.\n<div style=\"margin-bottom: 10px\"></div>\n\n### The Depths\nSome cards in this scenario reference an area called “the Depths.”<br>\nThe Depths is an out-of-play area next to the act and agenda deck that enemies can enter and leave via card effects. Generally speaking, enemies in play will move to the Depths whenever the investigators reach the next Deluge level. Although the Depths are out of play, whenever an enemy moves to the Depths, it keeps all tokens and attachments unless otherwise specified. Enemies in the Depths are considered to be out of play, and cannot be affected by player cards or investigator actions. However, enemies that are in the Depths can re-enter play by a variety of scenario card abilities.\n<div style=\"margin-bottom: 10px\"></div>\n\n### The Deck of Burdens\nThe Deck of Burdens is a set of 8 Weaknesses with the <t>Burden</t> trait required to play A Chorus of Suffering. These cards cannot be permanently added to an investigator's deck. Instead, when the investigators are instructed to construct the Teatro di San Carlo (either during setup or when advancing Act 1A,) all <t>Burden</t> cards in play return to the Deck of Burdens, are shuffled together, and are then distributed face down amongst the cards that make up each new level of the Teatro di San Carlo.\n\n:::image-fade-top 100% 87mm top\n./images/Moth_Dust_Kim_Myatt.jpg\n:::\n\n:::codex\n:::center\n<div style=\"margin-top: -10px\"></div>\n### Vision I\n<div style=\"margin-top: -10px\"></div>\n### Do not read unless instructed\n:::\n<div style=\"margin-top: 5px\"></div>\n*You’re no longer sure where the Teatro di San Carlo ends, or where your mind begins. The flooded corridors twist and stretch, endless and labyrinthine. Time unravels here, dissolving into the gray rain. Things are sometimes now, and then, or when -- and forever. It's all you can do stay lucid amidst the oppressive hopelessness and the rising tide. All you can be sure of is the weight of grief pressing down upon you. You understand very little about this place, but for one thing: this is her domain, a realm of despair that stretches across the world like a gloved hand.*<br>\n\n- Remember that \"*you had the first vision.*\"\n:::\n<div style=\"margin-top: -7px\"></div>\n:::\n\n:::codex\n:::center\n<div style=\"margin-top: -10px\"></div>\n### Vision II\n<div style=\"margin-top: -10px\"></div>\n### Do not read unless instructed\n:::\n<div style=\"margin-top: 5px\"></div>\n<i>The vision unfolds in fragments, divorced from any sense of time or place. A figure emerges from the shadows -- an older woman in a black gown, stern-faced and austere. Moments later, a second woman emerges from the fog inside your mind, young and radiant, in a white peasant's dress.\n\nAlmost instantly, something surges forward from the older woman's chest -- something restless and hungry. For the briefest moment, you see the hollowed-out soul it leaves behind—fragile, broken. Discarded. The older woman's body crumples to the floor, dissipating like ashes. The remaining woman stands taller, predatory, her features sharpening into something alluring and terrifying.\n\nThis was the woman who would become Ana Giuliano. A new vessel.</i>\n\n- Remember that \"*you had the second vision.*\"\n:::\n<div style=\"margin-top: -7px\"></div>\n:::\n\n<div style = \"break-after: column\"></div>\n\n:::codex\n:::center\n<div style=\"margin-top: -10px\"></div>\n### Vision III\n<div style=\"margin-top: -10px\"></div>\n### Do not read unless instructed\n:::\n<div style=\"margin-top: 5px\"></div>\n<i>Disjointed flashes of Madame Giuliano course through your mind. She's as you know her now, seated across from Amalia in a grand room, all velvet curtains and flickering candlelight. She presents herself as a mentor, a confidante. You see their hands touch briefly -- accidental, yet intimate.\n\nAnother vision, another day. Madame Giuliano gives Amalia a gift -- a silver necklace. \"For you,\" Ana says, clasping it around the young singer's neck. \"You’re destined for greatness, my dear.\" Amalia’s face lights up with gratitude, unaware of the weight the necklace bears -- the subtle thread of power Ana has woven into it.\n\nThe scene shifts yet again. Another night. Amalia is surrounded by admirers, but her gaze searches for one person. When she finds Madame Giuliano in the crowd, their connection is undeniable. As if Ana’s approval is the only thing that matters.\n\n“You and I, we’re the same,” Madame Giuliano whispers. “I see **so** much of myself in you.”</i>\n\n- Remember that \"*you had the third vision.*\"\n:::\n<div style=\"margin-top: -7px\"></div>\n:::\n\n:::codex\n:::center\n<div style=\"margin-top: -10px\"></div>\n### Vision IV\n<div style=\"margin-top: -10px\"></div>\n### Do not read unless instructed\n:::\n<div style=\"margin-top: 5px\"></div>\n<i>My child... what drives you forward...?\" A voice calls out in your mind. It addresses you clearly, intimately. It knows you. \"What do you seek...?\"\n\n“Think back... to your childhood... those fleeting moments... the sensations you clung to... the words you once spoke...” The voice lingers on each syllable, drawing out your memories -- the ones you’d rather forget. “Your emotions... fragile... fleeting...”\n\n“Time... it slips through your fingers... No matter how tightly you grasp it... no matter how desperately you hold on... It escapes you...\"\n\n\"And yet... perhaps grand truths, fearful truths... await you still...”</i>\n\n- Remember that \"*you had the final vision.*\"\n- The investigator who had this vision must immediately add the set-aside Amaranthine Katadesmos weakness to their deck. This card does not count toward their deck size.\n:::\n<div style=\"margin-top: -7px\"></div>\n:::\n\n[pagebreak]\n\n:::resolution\n## DO NOT READ<br><div style=\"font-size:17px;\">until the end of the scenario\n<div style=\"margin-top: 5px\"></div>\n\n**If no resolution was reached because each investigator was defeated:** <i>The soft laughter of couples strolling by fades in and out, coaxing you back to the waking world. Slowly, painfully, you awaken in the gritty sand of Mappatella Beach. Your body aches in ways you've never felt before. How did you escape? How did you survive? The memory of the sunken, otherworldly Teatro di San Carlo feels impossibly distant now, like something from another life.\n\nAs you make your way back into the city, a newspaper boy announces the morning headlines. “Opera star Amalia Verdi -- gone missing! Dressing room ransacked! Police suspect foul play!”\n\nYou aren't sure whether Amalia was the culprit behind your terrible experience inside the opera house, or if she was yet another victim of Mater Lachrymarum's machinations, but the news of her disappearance underscores your failure. When you finally do reach the train, a glance into the small mirror on the wall stops you cold. The face staring back at you has aged. Deep creases carve into your skin, which now sags from your cheeks like an old curtain. Panic begins to rise into your throat.\n\nHow long were you trapped in that terrible place?\n\nHow many years has Mater Lachrymarum stolen from you?</i>\n- Record in your campaign log that *You visited the Gulf of Naples.*\n\n- Record in your campaign log that *Mater Lachrymarum's power grows.*\n\n- Each investigator takes 1 physical trauma for the time that was lost forever in Mater Lachrymarum's realm.\n\n- Check your campaign log. If *Gigi Giuliano is assisting the investigation*, record in your campaign log that *You lost Jackie Giuliano's trail.*\n\n- Skip to **Resolution 4.**\n\n**Resolution 1:** <i>Heavy curtains block the midday sun from shining into Amalia's personal apartment, casting her otherwise opulent quarters into a dim gloom. She gestures toward the mild-mannered aide at her side, who thanks you for freeing her from the grip of something far darker than she could have ever imagined. But then man’s voice falters, and he delivers his next words in a hushed, almost reverent tone: the experience has cost Amalia her voice. She will never sing again.\n\nAmalia pinches her lips into a thin, hard line as her aide explains there is no hope of recovery, no chance of reclaiming what was taken. For her, the stage is forever lost. She gestures to a stack of papers on the nearby table -- her financial records. \"Amalia wishes to return all the money Madame Giuliano invested in her career,\" Her aide explains. \"Every lira. She does not want anything to do with that woman ever again.\"\n\nAs you rise to leave, Amalia gestures at a small wooden box on the table beside her. The man retrieves a sheaf of yellowing paper from within and hands it to you. \"This,\" the attendant explains, \"was composed by Amalia's grand-uncle, Giuseppe Verdi. The Sicilian Vespers. An accursed opera that Madame Giuliano wished Amalia to perform. She wishes to give it to you, as a gift... or perhaps a warning.\"\n\nAmalia’s eyes meet yours, filled with an unspoken apology. She has given you what she can, but in the wake of her loss, it is all that is left of her legacy.</i>\n\n- Record in your campaign log that *You visited the Gulf of Naples.*\n- Record in your campaign log that *You rescued Amalia Verdi.* You gain 2 bonus experience for freeing Amalia from Mater Lachrymarum's control.\n\n<div style=\"break-after: column;\"></div>\n\n\n<img src = \"{./images/ignasi-monreal_Gucci SS18 Campaign (1).png}\" style = \"height: 100mm; width: 100%\">\n\n\n- Any one investigator may add the I Vespri Siciliani story asset totheir deck. This card does not count toward their deck size.\n- Each investigator takes 1 mental trauma from the loss of identity they endured within Mater Lachrymarum's world of suffering.\n\n- Check your campaign log.\n:::indent\n:::bullet\n- If *Gigi Giuliano is assisting the investigation*, skip to **Resolution 3.**\n- If not, skip to **Resolution 4.**\n:::\n:::\n\n**Resolution 2:** <i>The next few days slip by in silence as you lie low, biding your time until your train is ready to leave Italy behind for good. The papers tell you all you need to know. Shortly after you escaped the Teatro di San Carlo's flooded depths, Amalia Verdi’s lifeless, waterlogged body was found stuffed into her dressing room closet. You feel a bitter pang of remorse, but you remind yourself of the truth— you acted in self defense and in desperation, and no evidence exists that could stand to connect you to her demise, nor to the rain-soaked world of despair where it took place.\n\nYet still, the memory of it haunts you: her face in those final moments, her broken voice. Your only solace is that Amalia's death has robbed Mater Lachrymarum of a precious vessel. One less weapon in her arsenal, you think to yourself. You hope that when the time comes, this will count for something.</i>\n\n- Record in your campaign log that *You visited The Gulf of Naples.*\n- Record in your campaign log that *Mater Lachrymarum's power wanes.* Remove one <elder_thing> from the chaos bag for the remainder of the campaign.\n- Each investigator takes 1 mental trauma from the guilt of their involvement in Amalia Verdi's death.\n:::indent\n:::bullet\n- Check your campaign log.\n- If *Gigi Giuliano is assisting the investigation*, skip to **Resolution 3.**\n- Otherwise, skip to **Resolution 4.**\n:::\n:::\n\n[pagebreak]\n\n**Resolution 3:** <i>The truth about Jackie surfaces in fragments. While you traveled through the Teatro di San Carlo, offering up pieces of your memory to satisfy the Mother of Tears' insatiable cravings, Gigi had gone through her own set of private, harrowing revelations.\n\nJackie had always truly been Ana Giuliano's son -- both versions of her. The stern-faced woman in the photograph she keeps in her purse and the dazzling grande dame you first met that fateful night at the Hotel Seasons, both of them. That much, she's been able to accept. But the darker truth that gnaws at her is that Jackie is the creation of Mater Lachrymarum, stitched together from the darkness of that sinking world you barely escaped. That fact fills Gigi with a quiet, desperate horror. He was never truly hers to lose or keep.\n\nHe may never have been anything real at all.\n\nGigi currently sits across from you in your shared train booth, her gaze fixed somewhere on the horizon. \"Y'know, part of me feels about ready to go home,\" she says, addressing her reflection in the window more than she does you. \"Maybe I can just forget all about this. Go back to Chicago, take up a hobby -- Scrapbooking, maybe?\" She shifts slightly, looking at you from the corner of her eye. You can feel the edge in her tone. \"But the other part of me? It's angry as hell. I've been made a fool of. And like it or not, Jackie's mob is mine now. You might think I'm stupid to try -- hell, I know everybody does -- but if it's the last thing I do, I'm gonna make sure mother dear learns one lesson.\"\n\n\"Nobody screws with Gigi Giuliano and lives to tell about it.\"</i>\n\n- Record in your campaign log that *Gigi is angry as hell.* Search each investigator's deck and play area for Gigi Giuliano: Been Things, Seen Places and replace that card with the set-aside copy of Gigi Giuliano: Nobody's Angel for the remainder of the campaign. This card does not count toward their deck size.\n- Proceed to **Resolution 4.**\n\n<img src = \"{./images/countercurrent.jpg}\" style = \"height: 124mm; width: 100%\">\n\n\n**Resolution 4:** \n\n- Each investigator earns experience equal to the Victory X value of each card in the victory display. Each investigator also gains X bonus experience, where X is equal to the final level of the Deluge.\n- If there are a total of 10 or more resource tokens between [card:263ed7a3-c124-4c53-82b2-a56bd77ac670:name], [card:9be65fdb-ce78-41da-9edc-0d432a0c42d4:name], and [card:dc698d53-95e5-4182-93a8-462713435832:name], the investigators gain 2 additional bonus experience.\n- If you had all four visions during your journey through Mater Lachrymarum's realm, the investigators gain 2 additional bonus experience.\n- Check the campaign log.\n:::indent\n:::bullet\n- If *You have visited San Francisco, You have visited Freiburg im Breisgau,*** and*** You have visited the Gulf of Naples,* proceed to **Interlude: Our Ladies of Sorrow** (p. 40)\n- If *\"Maddalena guides your path,\"* the investigators must choose a destination they have yet to visit in order to continue their investigation:\n:::indent\n- To search for Mater Tenebrarum in San Francisco, California, proceed to **Scenario IV-A: The City of Fog.** (p. 25)\n- To search for Mater Suspiriorum in the city of Freiburg im Breisgau, Germany, proceed to **Scenario IV-B: The Garden of Bones.** (p. 30)\n:::\n:::\n:::\n- Otherwise, proceed to **Resolution 5.**\n\n**Resolution 5:** <i>When it’s finally time for your train to pull away from Napoli Campi Flegrei, Stolas is waiting for you inside your cabin, perched atop your luggage like he owns the place. You move to shoo the owl away, not wanting him to leave any unwelcome surprises on your belongings, but something catches your eye -- there's a thin roll of paper clutched in his talons. With a bit of coaxing, the owl surrenders the parchment.\n\nThe writing is elegant, fluid, unmistakably Maddalena’s. The message is brief, but it carries the weight of urgency:\n\n\"Time fragments, and the skies weep bitter tears of regret. Mater Lachrymarum's misery only grows. Whatever you’re doing—she’s taken notice. Her sisters have retreated to their homelands. You’ll find them in the cities of Freiburg im Breisgau and San Francisco. If you wish to survive, you must act.\"\n\nAttached to the bottom are several tickets: A pair for an ocean liner bound for the United States, as well as several boarding passes for both the European and American railways. Maddalena's message is predictably cryptic, laced with the promises of terrible danger you've come to expect from her. But there's something oddly comforting in it, too -- wherever she is, Maddalena's still looking out for you in her own way. As that thought crosses your mind, Stolas tears a strip of fabric from the lining of one of your spare garments and swallows it whole -- a nice reminder that, however much Maddalena is sticking her neck out for you, things are still very likely to go sideways.</i>\n\n- Record in your campaign log that \"*Maddalena guides your path.\"* The investigators must choose a destination in order to continue their investigation:\n:::indent\n:::bullet\n- To search for Mater Tenebrarum in San Francisco, California, proceed to **Scenario IV-A: The City of Fog.** (p. 25)\n- To search for Mater Suspiriorum in the city of Freiburg im Breisgau, Germany, proceed to **Scenario IV-B: The Garden of Bones.** (p. 30)\n:::\n\n",
                     "type": "scenario"
                 },
