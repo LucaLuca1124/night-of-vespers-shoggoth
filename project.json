@@ -9371,7 +9371,7 @@
             "id": "7c42cb12-cb7d-40c8-983c-aa5340cc41a7",
             "project_number": 143,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "These murders won't stop until you find the woman that's pulling the killer's strings. Track her down before Spadarotto gets another chance to strike.",
                 "illustration": "./images/serge-birault-helena.jpg",
                 "illustration_pan_x": 560,
@@ -9578,7 +9578,7 @@
             "id": "ced9323a-34da-404f-8294-c7f47bdb8b95",
             "project_number": 142,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "You've tracked down the twisted art dealer Pietro Spadarotto, and uncovered the method behind his string of heinous murders. Now, all that's left is to cut off his escape route into the fog and put an end to his crime spree once and for all.",
                 "illustration": "./images/richard-wright-richard-wright-godfather-basement.jpg",
                 "illustration_pan_x": -213.0,
@@ -9671,10 +9671,10 @@
                 "health": "3",
                 "horror": 2,
                 "illustration": "./images/oha-231104-01.jpg",
-                "illustration_pan_x": -1029.0,
-                "illustration_pan_y": 93.0,
+                "illustration_pan_x": -2001.0,
+                "illustration_pan_y": -535.0,
                 "illustration_rotation": -7.5,
-                "illustration_scale": 1.0,
+                "illustration_scale": 1.261,
                 "illustrator": "Illus. Kim Jaehyun",
                 "level": "None",
                 "subtitle": "The Scholar's Mistress",
@@ -9990,6 +9990,7 @@
             "project_number": 155,
             "front": {
                 "clues": "2<per>",
+                "collection_number": "<exn>a",
                 "connection": "cross",
                 "connections": [
                     "square"
@@ -10010,9 +10011,9 @@
             "back": {
                 "name": "<name>",
                 "clues": "2<per>",
-                "collection_icon": " ",
-                "collection_number": " ",
-                "collection_total": " ",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": " <exn>b",
+                "collection_total": " <esn>/<est>",
                 "connection": "cross",
                 "connections": [
                     "square"
@@ -10021,9 +10022,7 @@
                 "illustration_pan_y": 241.0,
                 "illustration_scale": 0.62,
                 "shroud": "1",
-                "subtitle": "Eagle's Point",
                 "text": "<b>If an investigator at your location controls the Megapolisomancy story asset:</b>\n::: blockquote\nDe Castries' book warns that the strength of Megapolisomantic magic weakens the further one ventures from a city's heart. Here, on the city’s outermost edge, you find his theory holds true -- it takes far more effort than usual to bend the fog to your will. As you struggle with the mist, you catch a strange sight -- a distant figure, brown and twisted, dances erratically on a faraway cliff, as if caught in the wind. You watch, uneasy, until it vanishes without a trace.\n:::\nPut a Fog Token on the furthest <t>San Francisco</t> location from you without a Fog Token. (If all eligible locations already have a Fog Token on them, put a Fog Token on Corona Heights instead.) Spawn the set-aside The Pale Brown Thing enemy at that location. Flip this card back over. It may not be flipped over again.\n::: hr\n<b>Otherwise:</b>\n::: blockquote\nYou tighten your coat around your shoulders as the sharp sea breeze cuts through the air. All the stories you’ve heard about California never prepared you for this kind of bracing cold.\n:::\nMove all Fog Tokens on <name> to The Presidio. Flip this card back over. Any investigator may flip this card over again.",
-                "traits": "San Francisco.",
                 "type": "story"
             },
             "encounter_number": "20",
@@ -10070,6 +10069,7 @@
             "project_number": 153,
             "front": {
                 "clues": "2<per>",
+                "collection_number": "<exn>a",
                 "connection": "slash",
                 "connections": [
                     "diamond"
@@ -10090,9 +10090,9 @@
             "back": {
                 "name": "<name>",
                 "clues": "2<per>",
-                "collection_icon": " ",
-                "collection_number": " ",
-                "collection_total": " ",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": " <exn>b",
+                "collection_total": "<esn>/<est>",
                 "connection": "slash",
                 "connections": [
                     "diamond"
@@ -10102,7 +10102,6 @@
                 "illustration_scale": 1.84,
                 "shroud": "2",
                 "text": "<b>If an investigator at your location controls the Megapolisomancy story asset:</b>\n::: blockquote\nDe Castries' book reveals a new layer to the Ferry Building’s façade -- the subtle, geometric angles etched into the base of its cornerstones make it clear that whoever designed the building intended it to serve as some kind of conduit. While its original purpose remains a mystery, the tome should allow you to harness its power for your own needs.\n:::\nYou may move any number of Fog Tokens on <name> to any <t>San Francisco</t> location. For each Fog Token moved in this way, gain 1 resource. \n::: hr\n<b>Otherwise:</b>\n::: blockquote\nA faceless figure is outlined against the mist, just barely obscured by the fog. A long droning noise emanates from its direction -- something halfway between a wounded animal and the whine of rusty machinery. \nBy the time you muster the courage to face it head-on, it has already vanished.\n:::\nIf any Fog Dwellers are in play, choose one and shuffle it back into the encounter deck. \n::: hr\n<b>In either case:</b>\nFlip this card back over. It may not be flipped over again.",
-                "traits": "San Francisco. Rail.",
                 "type": "story"
             },
             "encounter_number": "18",
@@ -10190,7 +10189,7 @@
             "project_number": 154,
             "front": {
                 "clues": "1<per>",
-                "collection_number": "<exn>",
+                "collection_number": "<exn>a",
                 "connection": "triangle",
                 "connections": [
                     "square",
@@ -10213,9 +10212,9 @@
             "back": {
                 "name": "At the Crossroads",
                 "clues": "1<per>",
-                "collection_icon": " ",
-                "collection_number": " ",
-                "collection_total": " ",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
                 "connection": "triangle",
                 "connections": [
                     "square",
@@ -10226,9 +10225,7 @@
                 "illustration_pan_y": 150,
                 "illustration_scale": 1.119,
                 "shroud": "3",
-                "subtitle": "The Harlem of the West",
                 "text": "::: blockquote\nAn old woman in a fur coat steps off the trolley at Fillmore and Geary, cradling three tiny, fluffy dogs in her arms. She catches you staring and flashes you a warm smile. \"I like dogs! Welcome to San Francisco,” she beams, before disappearing down the bustling city street. It strikes you as odd that she was probably the first friendly person you've met since you arrived in this awful city, and possibly the last.\nThe trolley's conductor isn’t as cheerful. He slams a fist against the controls, cursing under his breath. \"Damn thing's always breaking down,\" he grumbles.\nIt looks like you won't be able to take the train for a while.\n:::\nSearch the encounter deck and discard pile for a copy of Trolley Problem and put it into play next to the agenda deck. Then, move up to 2 clues from another <t>Rail</t> location to the Fillmore District. Flip this card back over. It may not be flipped over again.",
-                "traits": "San Francisco. Rail.",
                 "type": "story"
             },
             "encounter_number": "19",
@@ -10394,7 +10391,7 @@
             "id": "3a1fd04f-20a0-42c8-beba-f05e5a05768d",
             "project_number": 173,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "Mater Suspiriorum has abandoned her host. Mother Helena is an empty husk. \nYou're free to take the missing townspeople. Go. ",
                 "illustration": "./images/paco-casares-thenunconvent.jpg",
                 "illustration_pan_x": 304.0,
@@ -10420,17 +10417,16 @@
             "id": "5916aaec-c316-4ea7-bf24-dc7536f697bf",
             "project_number": 178,
             "front": {
+                "clues": "2",
                 "doom": "2",
-                "flavor_text": "::: center\nIn the wake of your terrible deed, an avatar of righteous vengeance has been born from Mother Helena's corpse. Do you have the strength to stand against Her fury?\n:::",
                 "illustration": "./images/anato-finnstark-anato-finnstark-3.jpg",
                 "illustration_pan_x": 0.0,
-                "illustration_pan_y": -1203.0,
-                "illustration_scale": 1.7617,
+                "illustration_pan_y": -1325.0,
                 "illustrator": "Illus. Anato Finnstark",
                 "index": "2a",
                 "level": "None",
-                "text": "<b>Jinx --</b> Test <combat> or <agility> (3). If you fail, Tisiphone attacks you, regardless of her location.\n<obj> If Tisiphone is defeated: <resolution><b>R2.",
-                "type": "agenda"
+                "text": "::: center\n<i>In the wake of your terrible deed, an avatar of righteous vengeance has been born from Mother Helena's corpse. Do you have the strength to stand against Her fury?</i>\n:::\n<b>Jinx --</b> Test <combat> or <agility> (3). If you fail, Tisiphone attacks you, regardless of her location.\n<obj> If Tisiphone is defeated: <resolution><b>R2.",
+                "type": "act_agenda_full"
             },
             "back": {
                 "name": "Tisiphone Comes",
@@ -10461,6 +10457,7 @@
             "back": {
                 "name": "Inspector Zimmermann",
                 "attack": "4",
+                "collection_number": "<exn>b",
                 "damage": 2,
                 "evade": "2",
                 "flavor_text": "Mild-mannered Inspector Zimmermann has served the \nFreiburg Police force faithfully for nearly twenty years. He's spent ten of those years as a faithful thrall of the Mother of Sighs.",
@@ -10473,6 +10470,10 @@
                 "illustrator": "Illus. Zach Cohen",
                 "index": "1b",
                 "text": "<spawn> Freiburg im Breisgau.\nHunter. Jinxed. Inspector Zimmermann gets +1 <investigator> health.\n<for> At the end of the enemy phase, if Inspector Zimmermann is engaged with an investigator: Add 1 doom to the agenda.",
+                "text_region": {
+                    "height": 518,
+                    "inherit": true
+                },
                 "title": "<unique><name>",
                 "traits": "Humanoid. Police. Servitor. Elite.",
                 "type": "enemy",
@@ -10486,7 +10487,7 @@
             "id": "34b3d6b3-81ba-4e08-b217-9c406bd54ec9",
             "project_number": 172,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "You find yourself in the Abbey of St. Walpurga, somewhere deep in the Black Forest. You're closer than ever to finding Mater Suspiriorum, but it's clearer than ever that whatever's waiting for you at journey's end will not be easy or pleasant.",
                 "illustration": "./images/gilles-ketting-af-int-losttemple-a06.jpg",
                 "illustration_pan_x": 531.0,
@@ -10527,6 +10528,7 @@
             "back": {
                 "name": "Schiachpercht",
                 "attack": "2",
+                "collection_number": "<exn>b",
                 "damage": 0,
                 "evade": "2",
                 "health": "3<per>",
@@ -10540,6 +10542,10 @@
                 "index": "1d",
                 "subtitle": "Perchta's Beloved",
                 "text": "<spawn> The Schauinsland\nJinxed.\nDuring the enemy phase, Schiachpercht is considered to be at each <t>Mountain</t> location.\n<for> At the end of the enemy phase, if Schiachpercht is ready and unengaged: Each investigator at a <t>Hexenweg</t> location triggers the current Jinx.",
+                "text_region": {
+                    "height": 518,
+                    "inherit": true
+                },
                 "title": "<unique><name>",
                 "traits": "Paramental. Servitor. Elite.",
                 "type": "enemy",
@@ -10578,7 +10584,7 @@
                 "difficulty": "Hard/Expert",
                 "entries": [
                     {
-                        "text": "–X. X is 1 higher the current Act.",
+                        "text": "–X. X is 1 higher than the current Act.",
                         "token": "skull"
                     },
                     {
@@ -10604,7 +10610,7 @@
             "id": "938b9767-67e1-41d5-aa11-cb74820719cf",
             "project_number": 175,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "The hidden path inside the Midwife's Tunnel spills out into a cavern so vast, it makes you forget the frozen wasteland outside. Everything’s green as far as the eye can see; a secret world locked beneath the winter frost. Someone’s been through here recently, that much is clear from the lit torches that line the stone path forward. But as for what -- or who -- you’ll find at its end, that’s anyone’s guess. ",
                 "illustration": "./images/james-brisnehan-merlinscave-final-10.jpg",
                 "illustration_pan_x": 205.0,
@@ -10630,7 +10636,7 @@
             "id": "573a01a9-c33f-4971-9f00-43103f3d5369",
             "project_number": 171,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "You've discovered the entrance to a twisting maze of tunnels and crypts under the Haus zum Walfisch. If the missing townspeople were spirited away through these catacombs, you have to wonder -- what terrible purpose lay in wait for them, so far beneath the city?",
                 "illustration": "./images/sleeping-beauty_1959_disney_living-lines-library_background_88.jpg",
                 "illustration_pan_x": -723.0,
@@ -10671,6 +10677,7 @@
             "back": {
                 "name": "Schrätelhexe",
                 "attack": "2",
+                "collection_number": "<exn>b",
                 "damage": 1,
                 "evade": "4",
                 "health": "2",
@@ -10682,6 +10689,10 @@
                 "illustrator": "Illus. Peter Polach",
                 "index": "1f",
                 "text": "<spawn> Ritual Tangle\nElusive. Jinxed. Schrätelhexe gets +1 <investigator> health.\nSchrätelhexe takes 1 less damage from cards without the <t>Relic</t>, <t>Blessed</t>, or <t>Spell</t> traits.\n<for> While Schrätelhexe is not engaged with an investigator, you may not trigger the veiled keyword on locations.",
+                "text_region": {
+                    "height": 518,
+                    "inherit": true
+                },
                 "title": "<unique><name>",
                 "traits": "Geist. Witch. Elite.",
                 "type": "enemy",
@@ -10721,7 +10732,7 @@
             "id": "f5836add-0ff2-4fb2-b1cf-64de355169c2",
             "project_number": 177,
             "front": {
-                "clues": "<dash><per>",
+                "clues": "<dash>",
                 "flavor_text": "With every step you take deeper into the Black Forest, the shadows swallow what little light remains. There's something out here, watching you -- something old and malevolent.",
                 "illustration": "./images/ludas-matyi_matt-the-gooseboy_1977_production-art_background_07.jpg",
                 "illustration_pan_x": -486.0,
@@ -10773,7 +10784,7 @@
                 "attack": "4",
                 "damage": 3,
                 "evade": "4",
-                "flavor_text": "\"Grief went as her companion, along with \nTerror, Fear, and twitching Madness.\"\n -- Ovid, Metamorphoses Book IV.",
+                "flavor_text": "\"Grief went as her companion, along with<br>Terror, Fear, and twitching Madness.\"<br>-- Ovid, Metamorphoses Book IV.",
                 "health": "8",
                 "horror": 1,
                 "illustration": "./images/anato-finnstark-anato-finnstark-3.jpg",
@@ -10782,8 +10793,13 @@
                 "illustration_scale": 1.344,
                 "illustrator": "Illus. Anato Finnstark",
                 "level": "None",
+                "name_unique": "<unique>",
                 "subtitle": "The Avenger",
                 "text": "Hunter. Massive. Jinxed.\n<prey> Lowest remaining health.\n<name> gets +2 <investigator> health. ",
+                "text_region": {
+                    "height": 518,
+                    "inherit": true
+                },
                 "title": "<unique><name>",
                 "traits": "Avatar. Erinys. Monster. Elite.",
                 "type": "enemy",
@@ -10833,8 +10849,13 @@
                 "illustration_scale": 3.128,
                 "illustrator": "Illus. Shawn Barber",
                 "level": "None",
+                "name_unique": "<unique>",
                 "subtitle": "Abbey Custodian",
                 "text": "Aloof. Jinxed. Elusive.\n<reaction> If you evade Sister Brigitte by 2 or more or Sister Brigitte is defeated: Remember that \"<i>you found the key to the anchorite cells</i>.\"",
+                "text_region": {
+                    "height": 518,
+                    "inherit": true
+                },
                 "title": "<unique><name>",
                 "traits": "Humanoid. Cultist. Elite.",
                 "type": "enemy",
@@ -10862,6 +10883,7 @@
                 "illustration_scale": 0.838,
                 "illustrator": "Illus. Stanislav Duminsky",
                 "level": "None",
+                "name_unique": "<unique>",
                 "subtitle": "Abbey Matron",
                 "text": "Aloof. Jinxed. Retaliate.\n<for> If <name> is ready and a clue is discovered at her location: Put 1 doom on Sister Ingrid.",
                 "title": "<unique><name>",
@@ -10883,17 +10905,23 @@
                 "attack": "3",
                 "damage": 1,
                 "evade": "4",
-                "flavor_text": "The former acting Headmistress of Nussbaum Academy wields a long, slender blade in her hand \nas she advances upon you. ",
+                "flavor_text": "The former acting Headmistress of Nussbaum Academy wields a long, slender blade in her hand as she advances upon you. ",
                 "health": "5",
                 "horror": 1,
                 "illustration": "./images/piotr-jablonski-portrait-of-the-eyeless-leaders-s.jpg",
-                "illustration_pan_x": -1348.0,
-                "illustration_pan_y": -262.0,
+                "illustration_mirror": true,
+                "illustration_pan_x": -2551.0,
+                "illustration_pan_y": -322.0,
                 "illustration_scale": 2.88,
                 "illustrator": "Illus. Piotr Jablonski",
                 "level": "None",
+                "name_unique": "<unique>",
                 "subtitle": "The Thread-Puller",
                 "text": "Hunter.\n<for> If <name> is in play or the victory display: Sister Ingrid and Sister Brigitte lose aloof and gain hunter.",
+                "text_region": {
+                    "height": 518,
+                    "inherit": true
+                },
                 "title": "<unique><name>",
                 "traits": "Humanoid. Cultist. Witch. Elite.",
                 "type": "enemy",
@@ -10913,7 +10941,7 @@
                 "attack": "0",
                 "damage": 0,
                 "evade": "0",
-                "flavor_text": "The old nun sits placidly amidst the muck and gloom, \na quiet spectator to the death surrounding her. \nHer sad, haunted expression remains unchanged. <br>",
+                "flavor_text": "The old nun sits placidly amidst the muck and gloom, a quiet spectator to the death surrounding her. Her sad, haunted expression remains unchanged.",
                 "health": "1",
                 "horror": 0,
                 "illustration": "./images/Screenshot_33.jpg",
@@ -10922,8 +10950,13 @@
                 "illustration_scale": 2.92,
                 "illustrator": "Illus. Giovanni Gasparro",
                 "level": "None",
+                "name_unique": "<unique>",
                 "subtitle": "Helena Nussbaum, Mother of the Black Forest Convent",
                 "text": "Aloof.\n<for> If <name> is added to the victory display: Remember that \"<i>blood has been spilled on hallowed ground</i>.\"",
+                "text_region": {
+                    "height": 518,
+                    "inherit": true
+                },
                 "title": "<unique><name>",
                 "traits": "Humanoid. Elite.",
                 "type": "enemy",
@@ -10963,26 +10996,8 @@
                 "connections": "<copy>",
                 "flavor_text": "The city's streets awash in the aroma of \nroasted chestnuts from market stalls and the \nearthy fragrance of centuries-old timber. \nThe locals say the coming winter will be a cold one.",
                 "illustration": "./images/bella-bergolts-peq2.png",
-                "illustration_pan_x": 68,
-                "illustration_pan_y": 53,
-                "illustration_scale": 0.8458,
                 "traits": "Freiburg. Central.",
                 "type": "location_back"
-            },
-            "encounter_number": "12",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "Inspector Vogel",
-            "id": "e8ab21b8-2127-4be8-8f54-1e6c9e6c87db",
-            "project_number": 186,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\nIt turns out you're not the only ones searching for the missing townsfolk. Near the student dormitories, you're intercepted by a young, earnest police inspector named Fritz Vogel. He’s almost too eager to question you, and your conversation quickly shifts to comparing notes. “It was late, you know?\" Vogel says, recounting a young man he tailed earlier that week before he disappeared into thin air. There was something strange in the way the boy moved -- like he wasn’t really there anymore, just... following something. Figured he was a drunk. Last I saw him was near the Münsterplatz. Then, gone. Vanished.\" Before Vogel excuses himself, he leaves an offer to meet again should your search bear any fruit. \"If you find anything, let me know. If I’m off duty, Inspector Hans Zimmermann’s the man posted here. I'm sure he'll be keen to help you out.\"\n:::\nChoose an investigator at your location to test <intellect> or \n<willpower> (2). If that test succeeds, remove X clues from The Cathedral of Our Lady and return them to the token bank. X is the amount the test succeeded by (to a minimum of 1.)\n::: hr\nFlip this card back over and put 1 clue on University of Freiburg from the token bank. This card may be flipped over again.",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
             },
             "encounter_number": "12",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
@@ -10993,6 +11008,7 @@
             "project_number": 180,
             "front": {
                 "clues": "1<per>",
+                "collection_number": "<exn>a",
                 "connection": "diamond",
                 "connections": [
                     "square",
@@ -11012,14 +11028,22 @@
                 "type": "location"
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
-                "illustration": "./images/brandon-bien-eih-050-mood (1).jpg",
+                "name": "Inspector Vogel",
+                "clues": "1<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "diamond",
+                "connections": [
+                    "square",
+                    "empty"
+                ],
                 "illustration_pan_x": -411,
                 "illustration_pan_y": 233,
                 "illustration_scale": 1.32,
-                "traits": "Freiburg.",
-                "type": "location_back"
+                "shroud": "3",
+                "text": "::: blockquote\nIt turns out you're not the only ones searching for the missing townsfolk. Near the student dormitories, you're intercepted by a young, earnest police inspector named Fritz Vogel. He’s almost too eager to question you, and your conversation quickly shifts to comparing notes. “It was late, you know?\" Vogel says, recounting a young man he tailed earlier that week before he disappeared into thin air. There was something strange in the way the boy moved -- like he wasn’t really there anymore, just... following something. Figured he was a drunk. Last I saw him was near the Münsterplatz. Then, gone. Vanished.\" Before Vogel excuses himself, he leaves an offer to meet again should your search bear any fruit. \"If you find anything, let me know. If I’m off duty, Inspector Hans Zimmermann’s the man posted here. I'm sure he'll be keen to help you out.\"\n:::\nChoose an investigator at your location to test <intellect> or \n<willpower> (2). If that test succeeds, remove X clues from The Cathedral of Our Lady and return them to the token bank. X is the amount the test succeeded by (to a minimum of 1.)\n::: hr\nFlip this card back over and put 1 clue on University of Freiburg from the token bank. This card may be flipped over again.",
+                "type": "story"
             },
             "encounter_number": "13",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
@@ -11030,6 +11054,7 @@
             "project_number": 182,
             "front": {
                 "clues": "2<per>",
+                "collection_number": "<exn>a",
                 "connection": "triangle",
                 "connections": [
                     "square",
@@ -11050,15 +11075,23 @@
                 "victory": "Victory 1."
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
-                "flavor_text": "",
+                "name": "The Belly of the Whale",
+                "clues": "2<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "triangle",
+                "connections": [
+                    "square",
+                    "crescent"
+                ],
                 "illustration": "./images/WhisperHouse Veiled-1.png",
                 "illustration_pan_x": 72,
                 "illustration_pan_y": -260,
                 "illustration_scale": 2,
-                "traits": "Freiburg.",
-                "type": "encounter"
+                "shroud": "2",
+                "text": "::: blockquote\nIt takes a while for it to click -- why the Whale House feels so wrong whenever you pass it by. The stonework is older, weathered by time and neglect, but there's no mistaking it. The place is almost identical to Nussbaum Academy. The resemblance is too close to be a coincidence. \nOnce you decide to break inside, your suspicions deepen. The layout is the same -- Every hall, every corner. It's like you're walking through the same nightmare all over again. Following a hunch, you head for where the headmistress’s office would have been, and find exactly what you were looking for: a secret passage, in the exact same place you found it back at the Academy.\n:::\nEach investigator loses all of their clues. Put each <t>Catacomb</t> location into play and shuffle the set-aside Paranormal Activity encounter set into the encounter deck, along with the encounter discard pile.\nRemove all doom from Agenda 1a. \n::: hr\nRemember that \"<i>you have found the way forward.</i>\" Flip this card back over. It may not be flipped over again.",
+                "type": "story"
             },
             "encounter_number": "15",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
@@ -11097,39 +11130,9 @@
                 "illustration_pan_y": 240,
                 "illustration_scale": 0.7628,
                 "traits": "Freiburg.",
-                "type": "location_back"
+                "type": "encounter"
             },
             "encounter_number": "14",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "The Belly of the Whale",
-            "id": "167496b0-6313-431f-bcd9-c64ec7666d85",
-            "project_number": 188,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\nIt takes a while for it to click -- why the Whale House feels so wrong whenever you pass it by. The stonework is older, weathered by time and neglect, but there's no mistaking it. The place is almost identical to Nussbaum Academy. The resemblance is too close to be a coincidence. \nOnce you decide to break inside, your suspicions deepen. The layout is the same -- Every hall, every corner. It's like you're walking through the same nightmare all over again. Following a hunch, you head for where the headmistress’s office would have been, and find exactly what you were looking for: a secret passage, in the exact same place you found it back at the Academy.\n:::\nEach investigator loses all of their clues. Put each <t>Catacomb</t> location into play and shuffle the set-aside Paranormal Activity encounter set into the encounter deck, along with the encounter discard pile.\nRemove all doom from Agenda 1a. \n::: hr\nRemember that \"<i>you have found the way forward.</i>\" Flip this card back over. It may not be flipped over again.",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "12",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "In Igne Veritas",
-            "id": "62a6875a-a41a-4d88-ab9f-075479476468",
-            "project_number": 197,
-            "front": {
-                "level": "None",
-                "text": "<b>If the investigators possess fewer than 3 <investigator> clues:</b>\n::: blockquote\nYou stare into flames of the pyre in the middle of the clearing, waiting for... what, exactly? Something. Anything? You're starting to feel a little ridiculous.\n:::\nFlip this card back over and put 1 clue on Mother's Cradle from the token bank. This card may be flipped over again.\n::: hr\n<b>If the investigators possess 3 <investigator> or more clues:</b>\n::: blockquote\nThe flickering light from the pyre in the center of the clearing casts long shadows across the the earth. Your foot catches on something solid, obscured by the darkness -- a half-buried root? You glance down, and you nearly leap back in shock. It's not a root, but the jagged remains of a human jawbone. The rest of the skull is still attached, half-submerged in the dusty earth, skeletal hands clawing upward like a swimmer lost beneath the surface. Before you can fully process the horror, you spot another one just a few yards away. And another. And another -- dozens, no, hundreds of skeletons lie scattered across the clearing, half-buried in the mossy ground around the flame.\n:::\nThe investigators must spend 3 <investigator> clues, as a group.\nRemember that \"<i>you unearthed a secret</i>.\"\nFlip this card back over. It may not be flipped over again.\n::: hr",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "12",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
         },
         {
@@ -11138,6 +11141,7 @@
             "project_number": 192,
             "front": {
                 "clues": "1<per>",
+                "collection_number": "<exn>a",
                 "connection": "hourglass",
                 "connections": [
                     "t",
@@ -11157,14 +11161,23 @@
                 "victory": "Victory 1."
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
+                "name": "In Igne Veritas",
+                "clues": "1<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "hourglass",
+                "connections": [
+                    "t",
+                    "heart"
+                ],
                 "illustration": "./images/CradleVeiled-1.png",
                 "illustration_pan_x": 72,
                 "illustration_pan_y": -260,
                 "illustration_scale": 2,
-                "traits": "Depths.",
-                "type": "encounter"
+                "shroud": "5",
+                "text": "<b>If the investigators possess fewer than 3 <investigator> clues:</b>\n::: blockquote\nYou stare into flames of the pyre in the middle of the clearing, waiting for... what, exactly? Something. Anything? You're starting to feel a little ridiculous.\n:::\nFlip this card back over and put 1 clue on Mother's Cradle from the token bank. This card may be flipped over again.\n::: hr\n<b>If the investigators possess 3 <investigator> or more clues:</b>\n::: blockquote\nThe flickering light from the pyre in the center of the clearing casts long shadows across the the earth. Your foot catches on something solid, obscured by the darkness -- a half-buried root? You glance down, and you nearly leap back in shock. It's not a root, but the jagged remains of a human jawbone. The rest of the skull is still attached, half-submerged in the dusty earth, skeletal hands clawing upward like a swimmer lost beneath the surface. Before you can fully process the horror, you spot another one just a few yards away. And another. And another -- dozens, no, hundreds of skeletons lie scattered across the clearing, half-buried in the mossy ground around the flame.\n:::\nThe investigators must spend 3 <investigator> clues, as a group.\nRemember that \"<i>you unearthed a secret</i>.\"\nFlip this card back over. It may not be flipped over again.\n::: hr",
+                "type": "story"
             },
             "encounter_number": "25",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
@@ -11175,6 +11188,7 @@
             "project_number": 194,
             "front": {
                 "clues": "2<per>",
+                "collection_number": "<exn>a",
                 "connection": "crescent",
                 "connections": [
                     "triangle",
@@ -11194,46 +11208,25 @@
                 "type": "location"
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
+                "name": "A Voice on the Wind",
+                "clues": "2<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "crescent",
+                "connections": [
+                    "triangle",
+                    "t"
+                ],
                 "illustration": "./images/james-brisnehan-merlinscave-final-03.jpg",
                 "illustration_pan_x": -275,
                 "illustration_pan_y": 242,
                 "illustration_scale": 1.0923,
-                "traits": "Depths.",
-                "type": "encounter"
-            },
-            "encounter_number": "27",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "The Crossroads Painting",
-            "id": "0405e97d-6be7-42f8-b87b-2d41a5add946",
-            "project_number": 198,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\nIn the center of the disk, a massive tree rises from the earth. On the disc's outer ring, a city rises from the ground -- wattled huts stand aside structures shockingly similar to the Bavarian tinder-framed buildings found throughout Freiburg, behind which rise a series of tall, gray towers studded with empty windows. A lone bird flies between the city and a bleak expanse littered with supine stick figures, strewn like fallen leaves. And there, at the other end of the outer ring, stands a featureless gray figure with three heads, its right arm raised in salutation. Something about the figure feels wrong, almost threatening, threatening, and the longer you stare at it, the more your discomfort grows. \nIt is then that you see it: the small stone carving at the base of the giant disc. \nIt's almost identical to the figure.\n:::\nTest <willpower> (3). If you fail, take 1 mental trauma.\n::: hr\nWhether you succeeded or failed at the test above, choose an investigator to put the set-aside Triad Figurine into their hand. That investigator may choose to add it to their deck. This card does not count toward that investigator's deck size.",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "12",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "A Voice on the Wind",
-            "id": "0c412f2c-819b-4297-ba5d-04a2b6ded975",
-            "project_number": 199,
-            "front": {
-                "level": "None",
+                "shroud": "2",
                 "text": "::: blockquote\nIt's hard to tell where the sounds are coming from, but you’re almost sure you heard someone whisper your own name. You glance around the cavern, checking to see if you've been followed. Nothing. Not a living soul in sight -- until your eyes land on a raven, perched on a nearby rock, busy picking apart the remains of an unlucky rat. Its beak works with a grim efficiency. And then, as if sensing your gaze, the bird's cold, black eyes meet yours.\nWithout warning, it lets out a sharp cry and swoops straight at you.\n:::\nSearch the encounter deck and discard pile for a Weeping Familiar enemy and draw it.\n::: hr\nFlip this card back over. This card may be flipped over again.",
                 "type": "story"
             },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "1232",
+            "encounter_number": "27",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
         },
         {
@@ -11242,6 +11235,7 @@
             "project_number": 193,
             "front": {
                 "clues": "1<per>",
+                "collection_number": "<exn>a",
                 "connection": "t",
                 "connections": [
                     "hourglass",
@@ -11260,14 +11254,23 @@
                 "type": "location"
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
+                "name": "The Crossroads Painting",
+                "clues": "1<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "t",
+                "connections": [
+                    "hourglass",
+                    "crescent"
+                ],
                 "illustration": "./images/james-brisnehan-merlinscave-final-09.jpg",
                 "illustration_pan_x": 72,
                 "illustration_pan_y": 83,
                 "illustration_scale": 0.9259,
-                "traits": "Depths.",
-                "type": "encounter"
+                "shroud": "3",
+                "text": "::: blockquote\nIn the center of the disk, a massive tree rises from the earth. On the disc's outer ring, a city rises from the ground -- wattled huts stand aside structures shockingly similar to the Bavarian tinder-framed buildings found throughout Freiburg, behind which rise a series of tall, gray towers studded with empty windows. A lone bird flies between the city and a bleak expanse littered with supine stick figures, strewn like fallen leaves. And there, at the other end of the outer ring, stands a featureless gray figure with three heads, its right arm raised in salutation. Something about the figure feels wrong, almost threatening, threatening, and the longer you stare at it, the more your discomfort grows. \nIt is then that you see it: the small stone carving at the base of the giant disc. \nIt's almost identical to the figure.\n:::\nTest <willpower> (3). If you fail, take 1 mental trauma.\n::: hr\nWhether you succeeded or failed at the test above, choose an investigator to put the set-aside Triad Figurine into their hand. That investigator may choose to add it to their deck. This card does not count toward that investigator's deck size.",
+                "type": "story"
             },
             "encounter_number": "26",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
@@ -11278,6 +11281,7 @@
             "project_number": 185,
             "front": {
                 "clues": "2<per>",
+                "collection_number": "<exn>a",
                 "connection": "diamond",
                 "connections": [
                     "triangle",
@@ -11297,46 +11301,25 @@
                 "type": "location"
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
+                "name": "Herr Blumhoff",
+                "clues": "2<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "diamond",
+                "connections": [
+                    "triangle",
+                    "square"
+                ],
                 "illustration": "./images/Hotel Veiled-1.png",
                 "illustration_pan_x": 72,
                 "illustration_pan_y": -260,
                 "illustration_scale": 2,
-                "traits": "Lodge. Hotel.",
-                "type": "encounter"
+                "shroud": "2",
+                "text": "::: blockquote\nHeinrich Blumhoff, the head of staff at the Berghotel Schauinsland, frowns as you lay out your reason for coming up the mountain. \"The old Midwife’s Tunnel? Locked up tight, I’m afraid. Too many young folks causing trouble -- the vandalizing, drawing the rude pictures on the walls, the sneaking off to… misbehave... It’s bad for business, you understand.\"\nWell. If Herr Blumhoff’s worried about his bottom line, you’ve got a pretty good idea how to grease his wheels...\n:::\nInvestigators at Zur Friedrichsruhe may choose to spend any combination of 4 <investigator> resources or clues.\n::: hr\nIf you chose to spend the required amount of resources and/or clues: Ignore the forced text on The Midwife's Tunnel for the remainder of the game. (<i>Place a horror token on The Midwife's Tunnel as a reminder.</i>) Flip this card back over. This card may be flipped over again.\n::: hr\nOtherwise, flip this card back over and put 1 clue on Zur Friedrichsruhe from the token bank. This card may be flipped over again.",
+                "type": "story"
             },
             "encounter_number": "18",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "Herr Blumhoff",
-            "id": "5a6cce52-80a6-406a-8f23-a9a886fdd753",
-            "project_number": 202,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\nHeinrich Blumhoff, the head of staff at the Berghotel Schauinsland, frowns as you lay out your reason for coming up the mountain. \"The old Midwife’s Tunnel? Locked up tight, I’m afraid. Too many young folks causing trouble -- the vandalizing, drawing the rude pictures on the walls, the sneaking off to… misbehave... It’s bad for business, you understand.\"\nWell. If Herr Blumhoff’s worried about his bottom line, you’ve got a pretty good idea how to grease his wheels...\n:::\nInvestigators at Zur Freidrichsruhe may choose to spend any combination of 4 <investigator> resources or clues.\n::: hr\nIf you chose to spend the required amount of resources and/or clues: Ignore the forced text on The Midwife's Tunnel for the remainder of the game. (<i>Place a horror token on The Midwife's Tunnel as a reminder.</i>) Flip this card back over. This card may be flipped over again.\n::: hr\nOtherwise, flip this card back over and put 1 clue on Zur Freidrichsruhe from the token bank. This card may be flipped over again.",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "12",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "The Warning",
-            "id": "caa9729f-0c51-4148-a182-6f850539623f",
-            "project_number": 201,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\nYou walk the length of the Midwife’s Tunnel twice over without finding a thing, but it's on your third pass that something truly odd occurs. A tall figure approaches you from down the long, dark tunnel, its hidden face behind a shaggy, grotesque mask. “You must decide now,” the thing rasps as you draw closer. “Turn back, and you may never reach this place again. Continue, and you may be lost.” You’re too stunned to respond, your words lost somewhere between disbelief and dread. The masked figure sniffs the air like a bloodhound before it resumes its slow, deliberate pace past you and down the Midwife's Tunnel. Just before it vanishes into the gloom, it offers you one final piece of advice over its shoulder: “You must not shed blood in the garden. You are warned.”\nThe encounter is over in less than a minute. As the strange figure disappears from sight, a sudden gust of wind whips through the tunnel. And then -- where there was only solid rock before -- a new path into the darkness lies behind you, a mouth yawning open in the stone.\n:::\nEach investigator loses all of their clues. Put each <t>Hexenweg</t> location into play and shuffle the set-aside Agents of Tears encounter set into the encounter deck, along with the encounter discard pile.\nRemove all doom from Agenda 1a. \n::: hr\nRemember that \"<i>you opened the path.</i>\" Flip this card back over. It may not be flipped over again.",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "12",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
         },
         {
@@ -11345,6 +11328,7 @@
             "project_number": 184,
             "front": {
                 "clues": "2<per>",
+                "collection_number": "<exn>a",
                 "connection": "triangle",
                 "connections": [
                     "square",
@@ -11366,14 +11350,24 @@
                 "victory": "Victory 1."
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
+                "name": "The Warning",
+                "clues": "2<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "triangle",
+                "connections": [
+                    "square",
+                    "diamond",
+                    "crescent"
+                ],
                 "illustration": "./images/Tunnel Veiled-1.png",
                 "illustration_pan_x": 72,
                 "illustration_pan_y": -260,
                 "illustration_scale": 2,
-                "traits": "Freiburg.",
-                "type": "encounter"
+                "shroud": "4",
+                "text": "::: blockquote\nYou walk the length of the Midwife’s Tunnel twice over without finding a thing, but it's on your third pass that something truly odd occurs. A tall figure approaches you from down the long, dark tunnel, its hidden face behind a shaggy, grotesque mask. “You must decide now,” the thing rasps as you draw closer. “Turn back, and you may never reach this place again. Continue, and you may be lost.” You’re too stunned to respond, your words lost somewhere between disbelief and dread. The masked figure sniffs the air like a bloodhound before it resumes its slow, deliberate pace past you and down the Midwife's Tunnel. Just before it vanishes into the gloom, it offers you one final piece of advice over its shoulder: “You must not shed blood in the garden. You are warned.”\nThe encounter is over in less than a minute. As the strange figure disappears from sight, a sudden gust of wind whips through the tunnel. And then -- where there was only solid rock before -- a new path into the darkness lies behind you, a mouth yawning open in the stone.\n:::\nEach investigator loses all of their clues. Put each <t>Hexenweg</t> location into play and shuffle the set-aside Agents of Tears encounter set into the encounter deck, along with the encounter discard pile.\nRemove all doom from Agenda 1a. \n::: hr\nRemember that \"<i>you opened the path.</i>\" Flip this card back over. It may not be flipped over again.",
+                "type": "story"
             },
             "encounter_number": "17",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
@@ -11421,6 +11415,7 @@
             "project_number": 196,
             "front": {
                 "clues": "1<per>",
+                "collection_number": "<exn>a",
                 "connection": "hourglass",
                 "connections": [
                     "t",
@@ -11440,46 +11435,26 @@
                 "type": "location"
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
+                "name": "Silentium",
+                "clues": "1<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "hourglass",
+                "connections": [
+                    "t",
+                    "crescent",
+                    "heart"
+                ],
                 "illustration": "./images/timespassing.jpg",
                 "illustration_pan_x": 70,
                 "illustration_pan_y": -1152,
                 "illustration_scale": 2.4752,
-                "traits": "Black Forest.",
-                "type": "encounter"
-            },
-            "encounter_number": "29",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "Silentium",
-            "id": "21bb0e2b-9f64-488d-8bc3-306ed6254d6e",
-            "project_number": 181,
-            "front": {
-                "level": "None",
+                "shroud": "4",
                 "text": "<b>If the investigators possess fewer than 3 <investigator> clues:</b>\n::: blockquote\nYou pull yourself out of the dense treeline, only to arrive at the ruins of the old chapel for the fourth -- no, fifth time. You're going in circles.\n:::\nFlip this card back over and put 1 clue on Forsaken Chantry from the token bank. This card may be flipped over again.\n::: hr\n<b>If the investigators possess 3 <investigator> or more clues:</b>\n::: blockquote\nYou trace your fingers along the weathered stone, brushing centuries of dirt from the inscription on the chapel's crumbling outer wall. The carved stone reveals a single Latin word carved into the stone: \"Silentium.\" \nInside the dilapidated old church, you crouch down to brush away debris from the base of where the altar must have once stood, and there it is: a faint seam in the stone, hidden in plain sight. With a soft groan, the passage opens, revealing a stairway spiraling down into darkness.\n:::\nThe investigators must spend 3 <investigator> clues, as a group.\nRemember that \"<i>you unearthed a secret</i>.\"\nFlip this card back over. It may not be flipped over again.\n::: hr",
                 "type": "story"
             },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "12",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "They Follow",
-            "id": "ea4113c0-1acb-4ef6-8b5f-3c2ff5230774",
-            "project_number": 180,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\nMovement flickers at the edges of your vision -- hazy, indistinct shadows that slip through the trees. Whatever they are, they don’t approach, instead merely lingering on the periphery of your vision. There must be a dozen of them, maybe more, but in the dim light it's impossible to tell for sure.\n:::\nSearch the encounter deck and discard pile for a copy of Grasping Shadow and spawn it at a connecting location. Flip this card back over. This card may be flipped over again.\n::: hr",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "12",
+            "encounter_number": "29",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
         },
         {
@@ -11488,6 +11463,7 @@
             "project_number": 197,
             "front": {
                 "clues": "2<per>",
+                "collection_number": "<exn>a",
                 "connection": "t",
                 "connections": [
                     "crescent",
@@ -11507,31 +11483,25 @@
                 "victory": "Victory 1."
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
+                "name": "The Vanished",
+                "clues": "2<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "t",
+                "connections": [
+                    "crescent",
+                    "hourglass"
+                ],
                 "illustration": "./images/Grove Veiled-1.png",
                 "illustration_pan_x": -228,
                 "illustration_pan_y": -680,
                 "illustration_scale": 2.8,
-                "traits": "Black Forest.",
-                "type": "encounter"
-            },
-            "encounter_number": "30",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "The Vanished",
-            "id": "fd408805-c923-435c-8155-9819ef08491a",
-            "project_number": 182,
-            "front": {
-                "level": "None",
+                "shroud": "3",
                 "text": "::: blockquote\nIt’s deep within the thicket, nestled among the gnarled trees and tangled vines, that you find the first of the statues. The figure is life-sized and carved from a pale gray marble with an odd, slick texture. The subject, a young woman in a flapper's dress, seems frozen in terror. Around a tree, another statue awaits -- a young man in policeman’s garb, his hand half-raised in some futile gesture of defense. And deeper still, you find another -- a little girl, barely ten, her body contorted as if caught in mid-scream. Are these merely statues? Or were these victims of the Schrätelhexe -- or something worse? \nSomething by the little girl's feet glints in the faint light. You stoop to claim it.\n:::\nTest <willpower> (3). If you fail, take 1 mental trauma.\n::: hr\nWhether you succeeded or failed at the test above, choose an investigator to put the set-aside Frau Perchta's Knife into their hand. That investigator may choose to add it to their deck. This card does not count toward that investigator's deck size.",
                 "type": "story"
             },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "12",
+            "encounter_number": "30",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
         },
         {
@@ -11540,6 +11510,7 @@
             "project_number": 195,
             "front": {
                 "clues": "2<per>",
+                "collection_number": "<exn>a",
                 "connection": "crescent",
                 "connections": [
                     "triangle",
@@ -11559,14 +11530,24 @@
                 "type": "location"
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
+                "name": "They Follow",
+                "clues": "2<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "crescent",
+                "connections": [
+                    "triangle",
+                    "t",
+                    "hourglass"
+                ],
                 "illustration": "./images/Bannwald Veiled-1.png",
                 "illustration_pan_x": 72,
                 "illustration_pan_y": -260,
                 "illustration_scale": 2,
-                "traits": "Black Forest.",
-                "type": "encounter"
+                "shroud": "3",
+                "text": "::: blockquote\nMovement flickers at the edges of your vision -- hazy, indistinct shadows that slip through the trees. Whatever they are, they don’t approach, instead merely lingering on the periphery of your vision. There must be a dozen of them, maybe more, but in the dim light it's impossible to tell for sure.\n:::\nSearch the encounter deck and discard pile for a copy of Grasping Shadow and spawn it at a connecting location. Flip this card back over. This card may be flipped over again.\n::: hr",
+                "type": "story"
             },
             "encounter_number": "28",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
@@ -11577,6 +11558,7 @@
             "project_number": 188,
             "front": {
                 "clues": "2<per>",
+                "collection_number": "<exn>a",
                 "connection": "triangle",
                 "connections": [
                     "diamond",
@@ -11597,31 +11579,25 @@
                 "victory": "Victory 1."
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
+                "name": "The Edge of Sight",
+                "clues": "2<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "triangle",
+                "connections": [
+                    "diamond",
+                    "crescent"
+                ],
                 "illustration": "./images/artem demura 2.jpg",
                 "illustration_pan_x": 72,
                 "illustration_pan_y": -107,
                 "illustration_scale": 1.9868,
-                "traits": "Schwarzwald.",
-                "type": "encounter"
-            },
-            "encounter_number": "21",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "The Edge of Sight",
-            "id": "92c8d605-857c-41a5-a12d-f12348ac501a",
-            "project_number": 196,
-            "front": {
-                "level": "None",
+                "shroud": "2",
                 "text": "::: blockquote\nThick roots and thorned bushes crowd the path at the bottom of the gorge. Somewhere far ahead of you, a figure moves -- just out of reach. She slips between the trees, but not before you catch a glimpse. Could it be? She matches the description of one of the missing young women from the city. But as you round a bend in the gorge, your excitement over finding the missing girl curdles into horror.\nThere, sprawled in the mud by the creekside, lies a skeleton. The tattered clothing draped across its bones bears an uncanny resemblance to what the missing woman had been last seen wearing. But the body -- it’s wrong. The decay, the way the flesh has all but rotted away, is far more advanced than the mere days she’s been gone. It shouldn’t be possible. Before you can investigate further, the last sliver of sunlight vanishes, swallowed by the canopy overhead. In an instant, the gorge plunges into total darkness.\nAnd then, the horrible, cackling laughter begins.\n:::\nEach investigator loses all of their clues. Put each <t>Bannwald</t> location into play and shuffle the set-aside Trauma encounter set into the encounter deck, along with the encounter discard pile.\nRemove all doom from Agenda 1a. \n::: hr\nRemember that \"<i>you made a troubling discovery.</i>\" Flip this card back over. It may not be flipped over again.",
                 "type": "story"
             },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "12",
+            "encounter_number": "21",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
         },
         {
@@ -11662,26 +11638,12 @@
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
         },
         {
-            "name": "Home",
-            "id": "18af4469-cfa7-4ec5-923b-dce48f050976",
-            "project_number": 195,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\nThe wind picks up across the lake, carrying with it a sound: your name, whispered so faintly you almost think you imagined it. You turn instinctively, to answer the call -- \nAnd you’re home.\nYour childhood home. You can hear your family in the next room, chatting happily among themselves. Everything is just as you remember it, down to the smallest detail -- even the smell. Emotion floods over you like a tidal wave. You run, eager to explore, to touch each familiar corner. But as you rush to start revisiting this impossible place, you pitch forward. \nYou’ve fallen waist-deep in the icy waters of Lake Titisee, your legs sinking into the muddy depths as you stop yourself from walking toward the center of the lake. Was that a memory? Who called your name?\nWhat do you think you're doing?\n:::\n::: hr\nTake 1 horror. You may choose to take 1 more horror. For each horror you took (<i>to a maximum of 2</i>), you may move a clue from a connecting location to Lake Titisee.\nFlip this card over. This card may be flipped over again.",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "12",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
             "name": "Lake Titisee",
             "id": "46f77ece-460e-48be-a167-6c17567b1cc9",
             "project_number": 187,
             "front": {
                 "clues": "2<per>",
+                "collection_number": "<exn>a",
                 "connection": "diamond",
                 "connections": [
                     "square",
@@ -11700,14 +11662,23 @@
                 "type": "location"
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
+                "name": "Home",
+                "clues": "2<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "diamond",
+                "connections": [
+                    "square",
+                    "triangle"
+                ],
                 "illustration": "./images/artem-demura-ozero.jpg",
                 "illustration_pan_x": 38,
                 "illustration_pan_y": -688,
                 "illustration_scale": 0.8313,
-                "traits": "Schwarzwald.",
-                "type": "encounter"
+                "shroud": "2",
+                "text": "::: blockquote\nThe wind picks up across the lake, carrying with it a sound: your name, whispered so faintly you almost think you imagined it. You turn instinctively, to answer the call -- \nAnd you’re home.\nYour childhood home. You can hear your family in the next room, chatting happily among themselves. Everything is just as you remember it, down to the smallest detail -- even the smell. Emotion floods over you like a tidal wave. You run, eager to explore, to touch each familiar corner. But as you rush to start revisiting this impossible place, you pitch forward. \nYou’ve fallen waist-deep in the icy waters of Lake Titisee, your legs sinking into the muddy depths as you stop yourself from walking toward the center of the lake. Was that a memory? Who called your name?\nWhat do you think you're doing?\n:::\n::: hr\nTake 1 horror. You may choose to take 1 more horror. For each horror you took (<i>to a maximum of 2</i>), you may move a clue from a connecting location to Lake Titisee.\nFlip this card over. This card may be flipped over again.",
+                "type": "story"
             },
             "encounter_number": "20",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
@@ -11718,6 +11689,7 @@
             "project_number": 191,
             "front": {
                 "clues": "2<per>",
+                "collection_number": "<exn>a",
                 "connection": "hourglass",
                 "connections": [
                     "t",
@@ -11736,14 +11708,23 @@
                 "type": "location"
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
+                "name": "Memory Eternal",
+                "clues": "2<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "hourglass",
+                "connections": [
+                    "t",
+                    "heart"
+                ],
                 "illustration": "./images/sebastian-wagner-roof-crypt-web.jpg",
                 "illustration_pan_x": -1290,
                 "illustration_pan_y": -1626,
                 "illustration_scale": 1.4,
-                "traits": "Catacombs.",
-                "type": "encounter"
+                "shroud": "5",
+                "text": "<b>If the investigators possess fewer than 3 <investigator> clues:</b>\n::: blockquote\nYou take a moment to pull the cobwebs from your hair as you reach a dead end at the far side of the crypt. Maybe you missed something.\n:::\nFlip this card back over and put 1 clue on Sealed Crypt from the token bank. This card may be flipped over again.\n::: hr\n<b>If the investigators possess 3 <investigator> or more clues:</b>\n::: blockquote\nYour search through the crypt yields little more than dust, until you find the sarcophagus belonging to Dorothea Spitznagel: Mother Superior of the order of St. Walpurga. You frown. Why would a nun be entombed here beneath the streets of Freiburg, rather than on consecrated ground? Especially a nun of such importance?\nOn a hunch, you grip the edge of the heavy lid and push. The stone groans in protest, but eventually shifts. Instead of the withered remains of a centuries-dead nun, you find something far stranger: a set of stone steps, spiraling down into deeper darkness...\n:::\nThe investigators must spend 3 <investigator> clues, as a group.\nRemember that \"<i>you unearthed a secret</i>.\"\nFlip this card back over. It may not be flipped over again.\n::: hr",
+                "type": "story"
             },
             "encounter_number": "24",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
@@ -11754,6 +11735,7 @@
             "project_number": 190,
             "front": {
                 "clues": "2<per>",
+                "collection_number": "<exn>a",
                 "connection": "t",
                 "connections": [
                     "crescent",
@@ -11773,46 +11755,25 @@
                 "victory": "Victory 1."
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
+                "name": "The Forgotten",
+                "clues": "2<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "t",
+                "connections": [
+                    "crescent",
+                    "hourglass"
+                ],
                 "illustration": "./images/459_max.jpg",
                 "illustration_pan_x": -129,
                 "illustration_pan_y": 47,
                 "illustration_scale": 1.6,
-                "traits": "Catacombs.",
-                "type": "encounter"
-            },
-            "encounter_number": "23",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "The Forgotten",
-            "id": "43dad0ab-d521-4c68-872e-2e92ec5e08d2",
-            "project_number": 184,
-            "front": {
-                "level": "None",
+                "shroud": "4",
                 "text": "::: blockquote\nAs you push deeper into the winding, subterranean passages beneath Freiburg, the sounds of the city above are replaced with something altogether different -- the sound of quiet whispers, too faint to understand. You had thought that you were just been hearing snippets of conversations from the town above, but as the minutes drag on, you start to see them -- the silvery figures, flickering at the edge of your vision. Men, women, and children, moving like shadows in the desolate corners of the tunnels. You're trespassing in the realm of Freiburg's dead.\n:::\nTest <willpower> (3). If you fail, search the encounter deck and discard pile for a copy of Hateful Apparition and draw it.\n::: hr\nFlip this card back over. This card may be flipped over again.",
                 "type": "story"
             },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "12",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "The Architect",
-            "id": "5591f446-2e77-40db-a631-7e837f627a7e",
-            "project_number": 183,
-            "front": {
-                "level": "None",
-                "text": "::: blockquote\nYou've pushed, prodded, and even prayed at the shrine, all to no avail. You've begun to feel a little foolish. It's only after exhausting your options that you notice the An inscription, faint and worn, etched intoe base of the shrine. You lean closer to make out the words, written in German:\n\"Hier liegen die Überreste von Elio Varelli; Architekt des Haus zum Walfisch und lebenslanger Freund von Erasmus.\" \n\"Here lie the remains of Elio Varelli; Architect of the Whale House and lifelong friend of Erasmus.\"\nElio Varelli? Could he be related to the man who built the Hotel Seasons in Arkham? That would be a strange coincidence, indeed. Before you can make sense of it, a soft, metallic clink breaks the silence. A small object has fallen from the shrine. You kneel, fingers brushing the cold ground, and reach for it.\n:::\n::: hr\nChoose an investigator to put the set-aside Pendant of the Antecedent into their hand. That investigator may choose to add it to their deck. This card does not count toward that investigator's deck size.",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "12",
+            "encounter_number": "23",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
         },
         {
@@ -11821,6 +11782,7 @@
             "project_number": 189,
             "front": {
                 "clues": "1<per>",
+                "collection_number": "<exn>a",
                 "connection": "crescent",
                 "connections": [
                     "triangle",
@@ -11838,31 +11800,25 @@
                 "type": "location"
             },
             "back": {
-                "connection": "<copy>",
-                "connections": "<copy>",
+                "name": "The Architect",
+                "clues": "1<per>",
+                "collection_icon": "<image src=\"./images/night of vespers.png\">",
+                "collection_number": "<exn>b",
+                "collection_total": "<esn>/<est>",
+                "connection": "crescent",
+                "connections": [
+                    "triangle",
+                    "t"
+                ],
                 "illustration": "./images/jim-artinian-shart-rendergeghard-04.jpg",
                 "illustration_pan_x": -1508,
                 "illustration_pan_y": 230,
                 "illustration_scale": 0.9205,
-                "traits": "Catacombs.",
-                "type": "encounter"
+                "shroud": "3",
+                "text": "::: blockquote\nYou've pushed, prodded, and even prayed at the shrine, all to no avail. You've begun to feel a little foolish. It's only after exhausting your options that you notice an inscription, faint and worn, etched into the base of the shrine. You lean closer to make out the words, written in German:\n\"Hier liegen die Überreste von Elio Varelli; Architekt des Haus zum Walfisch und lebenslanger Freund von Erasmus.\" \n\"Here lie the remains of Elio Varelli; Architect of the Whale House and lifelong friend of Erasmus.\"\nElio Varelli? Could he be related to the man who built the Hotel Seasons in Arkham? That would be a strange coincidence, indeed. Before you can make sense of it, a soft, metallic clink breaks the silence. A small object has fallen from the shrine. You kneel, fingers brushing the cold ground, and reach for it.\n:::\n::: hr\nChoose an investigator to put the set-aside Pendant of the Antecedent into their hand. That investigator may choose to add it to their deck. This card does not count toward that investigator's deck size.",
+                "type": "story"
             },
             "encounter_number": "22",
-            "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
-        },
-        {
-            "name": "Memory Eternal",
-            "id": "b91857f4-63c8-4eca-8a06-f6d97f18fc12",
-            "project_number": 185,
-            "front": {
-                "level": "None",
-                "text": "<b>If the investigators possess fewer than 3 <investigator> clues:</b>\n::: blockquote\nYou take a moment to pull the cobwebs from your hair as you reach a dead end at the far side of the crypt. Maybe you missed something.\n:::\nFlip this card back over and put 1 clue on Sealed Crypt from the token bank. This card may be flipped over again.\n::: hr\n<b>If the investigators possess 3 <investigator> or more clues:</b>\n::: blockquote\nYour search through the crypt yields little more than dust, until you find the sarcophagus belonging to Dorothea Spitznagel: Mother Superior of the order of St. Walpurga. You frown. Why would a nun be entombed here beneath the streets of Freiburg, rather than on consecrated ground? Especially a nun of such importance?\nOn a hunch, you grip the edge of the heavy lid and push. The stone groans in protest, but eventually shifts. Instead of the withered remains of a centuries-dead nun, you find something far stranger: a set of stone steps, spiraling down into deeper darkness...\n:::\nThe investigators must spend 3 <investigator> clues, as a group.\nRemember that \"<i>you unearthed a secret</i>.\"\nFlip this card back over. It may not be flipped over again.\n::: hr",
-                "type": "story"
-            },
-            "back": {
-                "type": "story"
-            },
-            "encounter_number": "12",
             "encounter_set": "773b11db-abc0-4ebe-a2ea-04421de19739"
         },
         {
@@ -12126,8 +12082,8 @@
                 "flavor_text": "The tiny icon you discovered in the Hexenweg thrums in your hand, guiding you forward -- but toward what, you can't be sure.",
                 "icons": "WIQ",
                 "illustration": "./images/elias-ravanetti-image1.png",
-                "illustration_pan_x": -476,
-                "illustration_pan_y": -23,
+                "illustration_pan_x": -609.0,
+                "illustration_pan_y": -207.0,
                 "illustration_rotation": -8.4,
                 "illustration_scale": 1.3304,
                 "illustrator": "Illus. Elias Ravanetti",
@@ -12453,7 +12409,7 @@
             "name": "The City of Fog",
             "id": "82cf0694-07d4-4bba-b5c1-467d7d8973d9",
             "code": "City",
-            "icon": "./images/trolley.png",
+            "icon": "C:/Users/krawc/Desktop/SCEDPL/Tłumaczenia/Kampanie Fanowskie/Night of Vespers/images/0_trolley.png",
             "meta": {
                 "location_active_layout": "9850fe20-b5a1-423e-a9c9-98490138fbf3",
                 "location_layouts": [
