@@ -61,7 +61,7 @@
         },
         {
             "name": "The Teachings of Aradia",
-            "id": "1de2b0f2-dc0d-4846-9801-14b93576a016",
+            "id": "1de2b0f2-dc0d-4846-9801-14b93576a017-The-Teachings-of-Aradia",
             "project_number": 105,
             "front": {
                 "entries": [
@@ -2526,7 +2526,7 @@
         },
         {
             "name": "Threnody for Our Lady: First Verse",
-            "id": "eaf6a500-e9ff-473d-8e57-68dd05601173",
+            "id": "eaf6a500-e9ff-473d-8e57-68dd05601173-Threnody-for-Our-Lady-First-Verse",
             "project_number": 215,
             "front": {
                 "doom": "3",
@@ -2578,7 +2578,7 @@
         },
         {
             "name": "Coda: Catharsis",
-            "id": "b77d2b66-c6f0-42a0-bdc1-622aab21ca7c",
+            "id": "b77d2b66-c6f0-42a0-bdc1-622aab21ca7c-Coda-Catharsis",
             "project_number": 222,
             "front": {
                 "clues": "<dash><per>",
@@ -2630,7 +2630,7 @@
         },
         {
             "name": "A Chorus of Suffering",
-            "id": "fee37e66-aae3-4623-8f61-2d10b5af1ffb",
+            "id": "1de2b0f2-dc0d-4846-9801-14b93576a017-A-Chorus-of-Suffering",
             "project_number": 214,
             "front": {
                 "entries": [
@@ -4711,7 +4711,7 @@
         },
         {
             "name": "Mother's Mercy",
-            "id": "08936f5d-f08d-49d8-a9d1-12ec306c2d0b",
+            "id": "1de2b0f2-dc0d-4846-9801-14b93576a017-Mothers-Mercy",
             "meta": {},
             "project_number": 257,
             "front": {
@@ -4813,7 +4813,7 @@
         },
         {
             "name": "The Palace of Sorrows",
-            "id": "3a3e89b4-5e66-4040-95c9-1371c14b7876",
+            "id": "eaf6a500-e9ff-473d-8e57-68dd05601173-The-Palace-of-Sorrows",
             "project_number": 258,
             "front": {
                 "doom": "5",
@@ -6491,7 +6491,7 @@
         },
         {
             "name": "The Succession of Witches",
-            "id": "d77a9392-a0b9-4f99-ad17-d6f8eb410a22",
+            "id": "b77d2b66-c6f0-42a0-bdc1-622aab21ca7c-The-Succession-of-Witches",
             "project_number": 285,
             "front": {
                 "clues": "<dash><per>",
@@ -9394,7 +9394,7 @@
         },
         {
             "name": "The City of Fog",
-            "id": "433ac99f-49fa-4bca-a18c-cb729dffbe89",
+            "id": "1de2b0f2-dc0d-4846-9801-14b93576a017-The-City-of-Fog",
             "project_number": 136,
             "front": {
                 "entries": [
@@ -9471,7 +9471,7 @@
         },
         {
             "name": "A World in Gray",
-            "id": "73cb91bc-fa82-49a8-a881-3185a0f30c60",
+            "id": "eaf6a500-e9ff-473d-8e57-68dd05601173-A-World-in-Gray",
             "project_number": 137,
             "front": {
                 "doom": "7",
@@ -9497,7 +9497,7 @@
         },
         {
             "name": "Murder in the Mist",
-            "id": "ecc83cd1-d97a-4e7b-94df-083cb24feab9",
+            "id": "b77d2b66-c6f0-42a0-bdc1-622aab21ca7c-Murder-in-the-Mist",
             "project_number": 141,
             "front": {
                 "clues": "2<per>",
@@ -10556,7 +10556,7 @@
         },
         {
             "name": "The Garden of Bones",
-            "id": "3d0745df-f31f-4b73-a624-4d0dd6ac6c32",
+            "id": "1de2b0f2-dc0d-4846-9801-14b93576a017-The-Garden-of-Bones",
             "project_number": 168,
             "front": {
                 "entries": [
@@ -10703,7 +10703,7 @@
         },
         {
             "name": "No Truce with the Furies",
-            "id": "28c02593-3c42-4172-be01-b632019a93fd",
+            "id": "eaf6a500-e9ff-473d-8e57-68dd05601173-No-Truce-With-the-Furies",
             "project_number": 169,
             "front": {
                 "doom": "7",
@@ -10729,7 +10729,7 @@
         },
         {
             "name": "Dark Hearts",
-            "id": "f5836add-0ff2-4fb2-b1cf-64de355169c2",
+            "id": "b77d2b66-c6f0-42a0-bdc1-622aab21ca7c-Dark-Hearts",
             "project_number": 177,
             "front": {
                 "clues": "<dash>",
@@ -13203,7 +13203,7 @@
                 {
                     "name": "Scenario V: Interlude B",
                     "id": "f6075316",
-                    "markdown": ":::codex\n:::center\n<div style=\"margin-top: -10px\"></div>\n### Scenario Interlude B\n:::\n\n<i>At last, you come to what must be the top of the Spire of Levana, and are greeted by a wondrous, surreal sight. The tower should not be able to contain this—a vast hall of black stone that shimmers like glass, so large that it feels like the entire Astral plane could fit within its boundaries. From the center of the hall, three massive corridors branch off, each ending in an immense throne of otherworldly design, befitting the three ancient, regal figures that sit upon them.\n\nThe Three Mothers.\n\nMaddalena strides forward, her movements sharp and deliberate. Her smirk remains, but now there is a fire in her eyes, a hunger that burns brighter than ever before. Atop their thrones, the three ancient women regard her as one might a disobedient child, their expressions a mix of scorn and mild amusement. “**The usurper-daughter returns**,” they call out in unison. \"**Thief. Unruly child. Herodias.\"**\n\n\"Good,\" Maddalena laughs, the sound sharp and cruel. “You remember. I have other names, if you like. Your High Priestess, if you prefer -- Your creator. Without me, you are nothing. And now, to nothing you return.” Maddalena raises her hands, chanting in a language so alien and ancient it seems to cut into the fabric of reality itself. Power surges through the chamber. The Mothers rise from their thrones in unison, their collective fury shaking the chamber to its foundation, but they are too late. Maddalena’s body contorts, her laughter growing wild and unhinged. The light from her hands intensifies, and when it fades, the thrones are empty. The Three Mothers are gone, and Maddalena remains—but she is no longer the woman you knew. Her body is transformed, her human frame grotesquely twisted into something otherworldly. Her head is now a shifting mass of glistening eyes, each one darting and blinking independently. A series of masklike faces orbit around her head, each one staring blankly into the distance. \"At last,\" each face says in perfect unison. \"It is finally mine.\"\n\nYou stagger back, horrified. Then, faintly, you hear voices—fragmented whispers. “**Fool -- **” they hiss, their tones dripping with venom. “**Deliverer of doom -- Herodias, betrayer -- binder -- covetous snake -- all of existence, undone at her will -- used you -- lies --**”\n\nAs if to punctuate the Three Mothers' terrible whispers, the great mass of eyes atop what was once Maddalena's head turns toward you. “You’ve been such excellent servants,” she says, her tone almost fond. “But this is where we part ways. I have no further need of you.”</i>\n\n- Proceed to **Scenario Interlude B Setup.**\n<div style=\"margin-bottom: -10px\"></div>\n:::\n\n:::location\nScenario Interlude B Setup\n:::\n<div style=\"margin-top: -10px\"></div>\n\n- Move each investigator to the [card:3a3e89b4-5e66-4040-95c9-1371c14b7876:name]. Then, remove each other location from the game, Place each other location with Victory X and no clues on it in the victory display. Discard any enemies in play.\n- Gather the *[encounter:43aad0ba-8517-4170-b29a-061b4843ff49:name]* encounter set and put the set-aside [card:c80c4259-da31-47e3-b1ed-0bc4479bd9fb:name], [card:53361ce4-eb5c-4d0c-91cb-1eb51f45e1a8:name], [card:f9725f07-ee90-44c2-a660-81046f8f7430:name], [card:77f85eee-2fd5-448b-88c0-4c2bda104e44:name], and [card:a852977d-297d-495f-bc8d-50825b98d1cb:name] locations into play, revealed.\n\n- Remove [card:b7069e5e-62bd-4878-a333-16543de436fe:name] from the game. Put the set-aside [card:2afad0fe-3df4-4eca-879e-dfa04e6e05b3:name] into play at the [card:a852977d-297d-495f-bc8d-50825b98d1cb:name].\n\n- Search each investigator's hand, play area, deck and discard pile for the [card:be6226c5-b68f-4862-a584-2ff636cb541c:name] story asset and immediately exile that card. Put the set-aside [card:a9e0ad6e-8dd0-4ed0-b1d7-dfd88ada9440:name] enemy into play at [card:f9725f07-ee90-44c2-a660-81046f8f7430:name].\n\n- Check the chaos bag. Add <tablet>, <cultist>, and <elder_thing> tokens to the chaos bag until there is a minimum of 2 of each of these tokens in the bag. (*If there were 2 or more of each of these tokens in the chaos bag already, skip this step.*)\n\n- Shuffle the remainder of the *[encounter:43aad0ba-8517-4170-b29a-061b4843ff49:name]* encounter set into the encounter deck, along with the encounter discard pile.\n\n- Proceed to **Act 2C: Wayward Daughter.** Resume playing.\n\n<div style=\"break-after: column;\"></div>\n\n:::location\n<div style= \"position: fixed; text-align: center; width: 50%;\">Suggested Location Placement for Act 2c</div>\n:::\n\n<img src = \"{./images/loc-V-IB-AMM.png}\" style = \"position: fixed; height: 50%; width: auto; margin-top: 30px; margin-left: 15px\">\n\n<div style=\"margin-bottom: 550px\"></div>\n\n:::image-fade-block 100% 125mm center\n./images/IMG_20191210_181120_845.jpg\n:::\n",
+                    "markdown": ":::codex\n:::center\n<div style=\"margin-top: -10px\"></div>\n### Scenario Interlude B\n:::\n\n<i>At last, you come to what must be the top of the Spire of Levana, and are greeted by a wondrous, surreal sight. The tower should not be able to contain this—a vast hall of black stone that shimmers like glass, so large that it feels like the entire Astral plane could fit within its boundaries. From the center of the hall, three massive corridors branch off, each ending in an immense throne of otherworldly design, befitting the three ancient, regal figures that sit upon them.\n\nThe Three Mothers.\n\nMaddalena strides forward, her movements sharp and deliberate. Her smirk remains, but now there is a fire in her eyes, a hunger that burns brighter than ever before. Atop their thrones, the three ancient women regard her as one might a disobedient child, their expressions a mix of scorn and mild amusement. “**The usurper-daughter returns**,” they call out in unison. \"**Thief. Unruly child. Herodias.\"**\n\n\"Good,\" Maddalena laughs, the sound sharp and cruel. “You remember. I have other names, if you like. Your High Priestess, if you prefer -- Your creator. Without me, you are nothing. And now, to nothing you return.” Maddalena raises her hands, chanting in a language so alien and ancient it seems to cut into the fabric of reality itself. Power surges through the chamber. The Mothers rise from their thrones in unison, their collective fury shaking the chamber to its foundation, but they are too late. Maddalena’s body contorts, her laughter growing wild and unhinged. The light from her hands intensifies, and when it fades, the thrones are empty. The Three Mothers are gone, and Maddalena remains—but she is no longer the woman you knew. Her body is transformed, her human frame grotesquely twisted into something otherworldly. Her head is now a shifting mass of glistening eyes, each one darting and blinking independently. A series of masklike faces orbit around her head, each one staring blankly into the distance. \"At last,\" each face says in perfect unison. \"It is finally mine.\"\n\nYou stagger back, horrified. Then, faintly, you hear voices—fragmented whispers. “**Fool -- **” they hiss, their tones dripping with venom. “**Deliverer of doom -- Herodias, betrayer -- binder -- covetous snake -- all of existence, undone at her will -- used you -- lies --**”\n\nAs if to punctuate the Three Mothers' terrible whispers, the great mass of eyes atop what was once Maddalena's head turns toward you. “You’ve been such excellent servants,” she says, her tone almost fond. “But this is where we part ways. I have no further need of you.”</i>\n\n- Proceed to **Scenario Interlude B Setup.**\n<div style=\"margin-bottom: -10px\"></div>\n:::\n\n:::location\nScenario Interlude B Setup\n:::\n<div style=\"margin-top: -10px\"></div>\n\n- Move each investigator to the [card:eaf6a500-e9ff-473d-8e57-68dd05601173-The-Palace-of-Sorrows:name]. Then, remove each other location from the game, Place each other location with Victory X and no clues on it in the victory display. Discard any enemies in play.\n- Gather the *[encounter:43aad0ba-8517-4170-b29a-061b4843ff49:name]* encounter set and put the set-aside [card:c80c4259-da31-47e3-b1ed-0bc4479bd9fb:name], [card:53361ce4-eb5c-4d0c-91cb-1eb51f45e1a8:name], [card:f9725f07-ee90-44c2-a660-81046f8f7430:name], [card:77f85eee-2fd5-448b-88c0-4c2bda104e44:name], and [card:a852977d-297d-495f-bc8d-50825b98d1cb:name] locations into play, revealed.\n\n- Remove [card:b7069e5e-62bd-4878-a333-16543de436fe:name] from the game. Put the set-aside [card:2afad0fe-3df4-4eca-879e-dfa04e6e05b3:name] into play at the [card:a852977d-297d-495f-bc8d-50825b98d1cb:name].\n\n- Search each investigator's hand, play area, deck and discard pile for the [card:be6226c5-b68f-4862-a584-2ff636cb541c:name] story asset and immediately exile that card. Put the set-aside [card:a9e0ad6e-8dd0-4ed0-b1d7-dfd88ada9440:name] enemy into play at [card:f9725f07-ee90-44c2-a660-81046f8f7430:name].\n\n- Check the chaos bag. Add <tablet>, <cultist>, and <elder_thing> tokens to the chaos bag until there is a minimum of 2 of each of these tokens in the bag. (*If there were 2 or more of each of these tokens in the chaos bag already, skip this step.*)\n\n- Shuffle the remainder of the *[encounter:43aad0ba-8517-4170-b29a-061b4843ff49:name]* encounter set into the encounter deck, along with the encounter discard pile.\n\n- Proceed to **Act 2C: Wayward Daughter.** Resume playing.\n\n<div style=\"break-after: column;\"></div>\n\n:::location\n<div style= \"position: fixed; text-align: center; width: 50%;\">Suggested Location Placement for Act 2c</div>\n:::\n\n<img src = \"{./images/loc-V-IB-AMM.png}\" style = \"position: fixed; height: 50%; width: auto; margin-top: 30px; margin-left: 15px\">\n\n<div style=\"margin-bottom: 550px\"></div>\n\n:::image-fade-block 100% 125mm center\n./images/IMG_20191210_181120_845.jpg\n:::\n",
                     "type": "interlude"
                 },
                 {
